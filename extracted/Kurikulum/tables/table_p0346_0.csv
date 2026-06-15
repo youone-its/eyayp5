@@ -1,0 +1,27 @@
+,CPL-6,,"Mampu merancang, mengintegrasikan, dan mengelola platform atau komponen perangkat keras maupun perangkat lunak
+menggunakan pemrograman integratif dan big data untuk mendukung aplikasi dan basis data berbasis jaringan.
+Capable of designing, integrating, and managing hardware and software platforms or components using integrative
+programming and big data to support network-based applications and databases.",,
+,,Capaian Pembelajaran Mata Kuliah (CPMK),,,
+,,Course Learning Outcomes (CLO),,,
+,CPMK-1,,"Mahasiswa mampu memahami cabang ilmu kriptografi dan kriptanalisis, serangan terhadap layanan kriptografi serta
+kriptografi klasik.
+Students can understand the branches of cryptography and cryptanalysis, attacks on cryptographic services and classical
+cryptography.",,
+,CPMK-2,,"Mahasiswa mampu memahami dan mengimplementasikan kriptografi modern, stream-chiper dan block chiper, serta
+kriptografi kunci publik.
+Students can understand and implement modern cryptography, stream-ciphers, and block ciphers, as well as public key
+cryptography.",,
+,CPMK-3,,"Mahasiswa mampu memahami dan mengimplementasikan pembangkit bilangan acak, Fungsi Hash satu arah dan digital
+signature.
+Students can understand and implement random number generators, one-way Hash Functions, and digital signatures.",,
+,CPMK-4,,"Mahasiswa mampu memahami dan mengimplementasikan protokol komunikasi kriptografi, key management dan
+steganografi.
+Students can understand and implement cryptographic communication protocols, key management and steganography.",,
+,,,"Matrik CPL – CPMK
+PLO – CLO Mapping
+CPMK CPL-4 CPL-6 Bobot
+CPMK-1 V 20%
+CPMK-2 V 30%
+CPMK-3 V 20%
+CPMK-4 V 30%",,

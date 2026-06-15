@@ -1,0 +1,29 @@
+"Deskripsi Singkat MK
+Course Description","Mata kuliah ini adalah kuliah pengantar keamanan siber yang mencakup dasar-dasar peretasan etis dan pengujian penetrasi serta
+mempersiapkan peserta untuk berkarir di bidang keamanan siber. Kursus ini akan memperkenalkan peserta pada konsep keamanan
+komputer dan jaringan seperti ancaman dan kerentanan, peretasan kata sandi, serangan aplikasi web, serangan IoT dan OT, komputasi
+awan, dasar-dasar pentesting, dan banyak lagi.
+This course is an introductory course in cybersecurity that covers the basics of ethical hacking and penetration testing and prepares
+participants for a career in cybersecurity. This course will introduce participants to computer and network security concepts such as threats
+and vulnerabilities, password hacking, web application attacks, IoT and OT attacks, cloud computing, pentesting basics, and more."
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Ethical Hacking:
+1. Introduction to Ethical Hacking
+2. Foot Printing and Reconnaissance
+3. Scanning Networks
+4. Enumeration
+5. Vulnerability Analysis
+6. System Hacking
+7. Malware Threats
+8. Sniffing
+9. Social Engineering
+10. Denial-of-Service
+11. Session Hijacking
+12. Evading IDS, Firewalls, and Honeypots
+13. Hacking Web Servers and Web Applications
+14. SQL Injection
+15. Hacking Wireless Networks and Mobile Platforms
+16. IoT and OT Hacking
+17. Cloud Computing
+18. Cryptography"

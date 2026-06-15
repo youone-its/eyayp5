@@ -1,0 +1,62 @@
+,,,"Data Storage in
+Big Data","• Hands-on
+Estimasi waktu:
+TM = 2 x 3 x 50’ = 300’
+PT = 2 x 3 x 60’ = 360’",,"• Redis
+• Neo4j
+Non-relational data
+storage with Hadoop:
+• NoSQL
+• Apache HBase
+• Apache Cassandra
+• MongoDB
+• MongoDB and Spark
+integration
+• Redis
+• Neo4j",
+9,"Mahasiswa mampu
+memahami dan
+menerapkan kueri data
+secara interaktif.
+Students are able to
+understand and apply data
+queries interactively.","Ketepatan dalam
+memahami dan
+menerapkan kueri
+data secara interaktif
+Accuracy in
+understanding and
+applying data queries
+interactively","Tugas Kelas
+Class Activity","Bentuk pembelajaran:
+• Kuliah
+• Diskusi interaktif
+• Scaffolding
+• Interactive discussion
+Metode pembelajaran:
+• Teacher talks
+• Small group
+discussion
+• Hands-on
+Estimasi waktu:
+TM = 3 x 50’ = 150’
+PT = 3 x 60’ = 180’","Bentuk
+pembelajaran:
+• Reading
+comprehension
+• Self-directed
+learning
+Estimasi waktu:
+BM = 3 x 60’ =
+180’","Query data interaktif:
+• Apache Drill
+• Apache Phoenix
+• Integrasi Phoenix
+dan Pig
+• PrestoDB
+Interactive data query:
+• Apache Drill
+• Apache Phoenix
+• Phoenix and Pig
+integration
+• PrestoDB",5%

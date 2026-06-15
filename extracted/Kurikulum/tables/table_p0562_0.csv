@@ -1,0 +1,25 @@
+,CPL-4,,"Mampu mengimplementasikan, mengelola, dan mengamankan informasi yang didistribusikan melalui jaringan komputer
+untuk menjamin kerahasiaan, integritas, dan ketersediaan informasi.
+Capable of implementing, managing, and securing information distributed over computer networks to ensure confidentiality,
+integrity, and availability of information.",,
+,CPL-5,,"Mampu menganalisis dan melakukan pengujian terhadap aplikasi berbasis komputer menggunakan teknik serta alat terkini
+sehingga menghasilkan aplikasi yang aman.
+Capable to analyze and test computer-based applications using the latest techniques and tools to produce safe applications.",,
+,,Capaian Pembelajaran Mata Kuliah (CPMK),,,
+,,Course Learning Outcomes (CLO),,,
+,CPMK-1,,"Mahasiswa mampu memahami dan menjelaskan konsep dasar cybersecurity.
+Students are able to understand and explain the basic concepts of cybersecurity.",,
+,CPMK-2,,"Mahasiswa mampu memahami dan menjelaskan teknik dasar cyber attack.
+Students are able to understand and explain basic cyber attack techniques.",,
+,CPMK-3,,"Mahasiswa mampu memahami dan menjelaskan cyber attack defense.
+Students are able to understand and explain cyber attack defense.",,
+,CPMK-4,,"Mahasiswa mampu melakukan manajemen cyber attack dan cyber defend.
+Students are able to manage cyber attacks and cyber defense.",,
+,,,"Matrik CPL – CPMK
+PLO – CLO Mapping
+CPMK CPL-2 CPL-4 CPL-5 Bobot
+CPMK-1 V V 25%
+CPMK-2 V V 25%
+CPMK-3 V V 25%
+CPMK-4 V V 25%
+Bobot CPL 13% 50% 38% 100%",,

@@ -1,0 +1,46 @@
+No./Kode,Bahan Kajian (BK),Deskripsi Bahan Kajian
+,,"tantangan interaksi pengguna pada sistem IoT;
+efek IoT terhadap pemrosesan sinyal, akuisisi
+data, dan jaringan sensor nirkabel; hubungan
+antara IoT dan pemrosesan informasi cerdas;
+serta perbandingan antara operasi internet dan
+operasi Internet of Things."
+BK-10,"Jaringan Komputer
+(ITE-NET Networking)","Bahan kajian ini mengulas topologi jaringan ad
+hoc dan jaringan tetap dalam berbagai skala
+(seperti LAN dan WAN); peran model berlapis
+(OSI Layer); protokol jaringan; masalah-masalah
+pada lapisan fisik, lapisan routing, hingga lapisan
+yang lebih tinggi terkait aplikasi dan keamanan;
+serta pendekatan dalam merancang arsitektur
+jaringan komputer dengan memperhatikan
+latensi, throughput, dan tingkat kesalahan dalam
+transmisi data."
+BK-11,"Teknologi Sistem Terintegrasi
+(ITE-IST Integrated Systems
+Technology)","Bahan kajian ini membahas tentang bahasa script
+beserta penggunaan dan arsitekturnya;
+antarmuka pemrograman aplikasi (API); serta
+praktik pemrograman yang mendukung
+manajemen, integrasi, dan keamanan sistem
+informasi terintegrasi dan terpadu yang
+mendukung sebuah organisasi."
+BK-12,"Teknologi Platform
+(ITE-PFT Platform
+Technologies)","Bahan kajian ini menggambarkan perbandingan
+berbagai sistem operasi yang ada, termasuk
+karakteristik, kelebihan, dan kekurangan masing-
+masing; membahas pemilihan, implementasi,
+integrasi, dan administrasi platform atau
+komponen untuk mendukung infrastruktur TI
+organisasi; serta menjelaskan dasar-dasar
+perangkat keras dan perangkat lunak serta
+bagaimana keduanya berintegrasi."
+BK-13,"Komputasi Awan
+(ITS-CCO Cloud Computing)","Bahan kajian ini mencakup paradigma komputasi
+awan; dasar-dasar komputasi awan, prinsip
+keamanan, dan aplikasinya; aspek teori, teknis,
+dan komersial dari komputasi awan; arsitektur
+dan pengembangan perangkat lunak berbasis
+awan; serta teknologi dan infrastruktur berbasis
+awan yang sudah ada dan sedang berkembang."

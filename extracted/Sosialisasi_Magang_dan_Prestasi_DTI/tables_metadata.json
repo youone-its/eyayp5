@@ -1,0 +1,830 @@
+[
+  {
+    "file": "table_p0001_0.csv",
+    "page": 1,
+    "table_index_on_page": 0,
+    "rows": 14,
+    "columns": 10,
+    "context_before": "Institut Teknologi Sepuluh Nopember\nSosialisasi\nMagang dan Prestasi\nDepartemen\nTeknologi Informasi\nTim Pengelola Magang Departemen\nMei 2025",
+    "context_after": "Institut Teknologi Sepuluh Nopember\nSosialisasi\nMagang dan Prestasi\nDepartemen\nTeknologi Informasi\nTim Pengelola Magang Departemen\nMei 2025"
+  },
+  {
+    "file": "table_p0002_0.csv",
+    "page": 2,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Link WAG DTI\nInformasi terkait konversi MBKM dan Prestasi akan dishare pada WAG berikut\nits.id/WAGMBKMPrestasiDTI\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Link WAG DTI\nInformasi terkait konversi MBKM dan Prestasi akan dishare pada WAG berikut\nits.id/WAGMBKMPrestasiDTI\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0002_1.csv",
+    "page": 2,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Link WAG DTI\nInformasi terkait konversi MBKM dan Prestasi akan dishare pada WAG berikut\nits.id/WAGMBKMPrestasiDTI\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Link WAG DTI\nInformasi terkait konversi MBKM dan Prestasi akan dishare pada WAG berikut\nits.id/WAGMBKMPrestasiDTI\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0003_0.csv",
+    "page": 3,
+    "table_index_on_page": 0,
+    "rows": 9,
+    "columns": 8,
+    "context_before": "Institut Teknologi Sepuluh Nopember\nMB-KM\nKegiatan Merdeka Belajar –\nKampus Merdeka",
+    "context_after": "Institut Teknologi Sepuluh Nopember\nMB-KM\nKegiatan Merdeka Belajar –\nKampus Merdeka"
+  },
+  {
+    "file": "table_p0004_0.csv",
+    "page": 4,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "MB-KM\nKegiatan Merdeka Belajar – Kampus Merdeka MBKM merupakan proses pembelajaran\nyang dilaksanakan di luar Program Studi baik yang ada di internal ITS maupun di luar ITS\nyang terdiri atas pembela",
+    "context_after": " Studi lain di dalam ITS;\n● Program Studi yang sama pada Perguruan Tinggi lain;\n● Program Studi lain pada Perguruan Tinggi lain; dan\n● Lembaga non Perguruan Tinggi.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0004_1.csv",
+    "page": 4,
+    "table_index_on_page": 1,
+    "rows": 2,
+    "columns": 2,
+    "context_before": "MB-KM\nKegiatan Merdeka Belajar – Kampus Merdeka MBKM merupakan proses pembelajaran\nyang dilaksanakan di luar Program Studi baik yang ada di internal ITS maupun di luar ITS\nyang terdiri atas pembela",
+    "context_after": " Studi lain di dalam ITS;\n● Program Studi yang sama pada Perguruan Tinggi lain;\n● Program Studi lain pada Perguruan Tinggi lain; dan\n● Lembaga non Perguruan Tinggi.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0004_5.csv",
+    "page": 4,
+    "table_index_on_page": 5,
+    "rows": 1,
+    "columns": 2,
+    "context_before": "MB-KM\nKegiatan Merdeka Belajar – Kampus Merdeka MBKM merupakan proses pembelajaran\nyang dilaksanakan di luar Program Studi baik yang ada di internal ITS maupun di luar ITS\nyang terdiri atas pembela",
+    "context_after": " Studi lain di dalam ITS;\n● Program Studi yang sama pada Perguruan Tinggi lain;\n● Program Studi lain pada Perguruan Tinggi lain; dan\n● Lembaga non Perguruan Tinggi.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0005_0.csv",
+    "page": 5,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Bentuk Kegiatan Pembelajaran (BKP) MBKM\n● Magang/ Praktik Kerja\n● Membangun Desa/ Kuliah Kerja Nyata Tematik\n● Pertukaran Pelajar Student Exchange)\n● Proyek Kemanusiaan\n● Penelitian/ Riset\n● Kegiatan",
+    "context_after": "k Kemanusiaan\n● Penelitian/ Riset\n● Kegiatan Wirausaha\n● Studi/ Proyek Independen\n● Asistensi Mengajar di Satuan Pendidikan\nhttps://www.its.ac.id/id/kampus-merdeka/\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0006_0.csv",
+    "page": 6,
+    "table_index_on_page": 0,
+    "rows": 10,
+    "columns": 8,
+    "context_before": "Institut Teknologi Sepuluh Nopember\nMagang DUDI\n(Dunia Usaha Dunia Industri)",
+    "context_after": "Institut Teknologi Sepuluh Nopember\nMagang DUDI\n(Dunia Usaha Dunia Industri)"
+  },
+  {
+    "file": "table_p0007_0.csv",
+    "page": 7,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Panduan Umum Magang DUDI\n● Pelaksanaan Program Magang DUDI ini mengacu kepada Permendikbud No 53\nTahun 2023 dan Peraturan Rektor ITS No 23 Tahun 2021\n● Program Magang DUDI Berbeda dengan MK Kerja Prak",
+    "context_after": "dan Magang\nKonversi SKEM\n● Program Magang DUDI WAJIB dilakukan secara offline WFO\n● Pelaksanaan Magang memiliki durasi waktu minimal 3 bulan dan maksimal 6\nbulan.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0008_0.csv",
+    "page": 8,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Panduan Umum Magang DUDI\n● Program Magang DUDI diperuntukkan untuk mahasiswa aktif ITS tingkat\nSarjana S1) dan/atau Diploma D4.\n● Selama Program Magang berlangsung, mahasiswa diberikan izin untuk s",
+    "context_after": "iah CPMK) yang selaras\ndengan Jobdesc Kegiatan) Magang.\n● Mahasiswa wajib dibimbing oleh Mentor Lapangan Mitra Industri) dan Dosen\nPembimbing Departemen/Prodi).\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0009_0.csv",
+    "page": 9,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Panduan Umum Magang DUDI\n● Sebelum Pelaksanaan Program Magang, Pihak Mitra Industri dan ITS WAJIB\nmembuat dan mengesahkan surat Perjanjian Kerja Sama PKS Program\nMagang. *)\n● Periode Program Magang ",
+    "context_after": "I  JUNI\n● Periode Program Magang SEMESTER GASAL : JULI  DESEMBER\n*) Merujuk pada Panduan Magang Kemdikbud Ristek 2024 dan Peraturan Rektor\nITS nomor 23 Tahun 2021\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0010_0.csv",
+    "page": 10,
+    "table_index_on_page": 0,
+    "rows": 3,
+    "columns": 7,
+    "context_before": "Magang Bersertifikat\nLuar ITS Magang Kerjasama\nJenis Program Magang Mandiri\nMagang Industri\ndi ITS\nMagang Berbayar\nDalam ITS*)\nMagang Konversi SKS\n*) Mengikuti aturan Kepegawaian/SDMO ITS\nInstitut Tek",
+    "context_after": "ar ITS Magang Kerjasama\nJenis Program Magang Mandiri\nMagang Industri\ndi ITS\nMagang Berbayar\nDalam ITS*)\nMagang Konversi SKS\n*) Mengikuti aturan Kepegawaian/SDMO ITS\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0011_0.csv",
+    "page": 11,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Jenis Program Magang\n● Magang Konversi SKS\nProgram Flagship dari Kemdikbudristek atau FHCI BUMN yang diakui secara nasional\ndalam bentuk pembelajaran di luar Kampus selama 2 semester, dan bisa/wajib\nd",
+    "context_after": "ersikan ke SKEM atau hanya untuk menambah pengalaman\nmahasiswa. *\n)* syarat dan ketentuan berlaku.\nBuku Petunjuk Teknis Program Magang MBKM & Magang Industri, 2024\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0012_0.csv",
+    "page": 12,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Jenis Program\nMagang di Luar\nITS\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Jenis Program\nMagang di Luar\nITS\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0013_0.csv",
+    "page": 13,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Program Magang Bersertifikat\nProgram Magang Bersertifikat adalah program magang flagship yang diinisiasi secara\nresmi oleh instansi tertentu dan diakui secara nasional. Program ini dirancang untuk\nmem",
+    "context_after": "Gerakan Inovasi Listrik Tenaga Surya) oleh Kementerian ESDM\n● Magang Generasi Bertalenta MAGENTA dan Program Magang Mahasiswa\nBersertifikat PMMB oleh FHCI BUMN\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0014_0.csv",
+    "page": 14,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 5,
+    "context_before": "Program Magang Bersertifikat\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Program Magang Bersertifikat\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0014_1.csv",
+    "page": 14,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 2,
+    "context_before": "Program Magang Bersertifikat\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Program Magang Bersertifikat\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0015_0.csv",
+    "page": 15,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Program Magang Kerjasama\nProgam Magang Kerjasama adalah Program magang yang diinisiasi oleh Mitra/\nDepartemen, dimana proses rekruitmen program dilakukan dan diinformasikan melalui\nSubdit PK2.\nPada pr",
+    "context_after": "ses rekruitmen program dilakukan dan diinformasikan melalui\nSubdit PK2.\nPada program ini Mitra Industri/Perusahaan sudah memiliki kerjasama PKS Magang)\ndengan ITS.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0016_0.csv",
+    "page": 16,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Program Magang Kerjasama\nProgram Magang Kerjasama ini dapat diinisiasi oleh:\n● Bidang Akademik dan Kemahasiswaan\nTerdiri dari\n○ Subdit PK2 Subdirektorat Pengembangan Kewirausahaan dan Karir), Direkto",
+    "context_after": "aan dan Karir), Direktorat\nKemahasiswaan\n○ Subdit PAK Subdirektorat Pengembangan Akademik dan Kerjasama),\nDirektorat Pengembangan Akademik dan Inovasi Pembelajaran\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0016_1.csv",
+    "page": 16,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Program Magang Kerjasama\nProgram Magang Kerjasama ini dapat diinisiasi oleh:\n● Bidang Akademik dan Kemahasiswaan\nTerdiri dari\n○ Subdit PK2 Subdirektorat Pengembangan Kewirausahaan dan Karir), Direkto",
+    "context_after": "aan dan Karir), Direktorat\nKemahasiswaan\n○ Subdit PAK Subdirektorat Pengembangan Akademik dan Kerjasama),\nDirektorat Pengembangan Akademik dan Inovasi Pembelajaran\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0017_0.csv",
+    "page": 17,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Program Magang Kerjasama\nProgram Magang Kerjasama ini dapat diinisiasi oleh:\n● Departemen/Prodi\n○ Departemen/prodi dapat mengajukan inisiasi Magang Kerjasama dengan Mitra\nIndustri/Perusahaan yang sebe",
+    "context_after": "ebelumnya sudah memiliki kerjasama dengan\ndepartemen/prodi.\n○ Departemen/prodi dapat menghubungi Subdit PAK DirPAIP untuk membantu\nproses legal formal PKS Magang).\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0017_1.csv",
+    "page": 17,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Program Magang Kerjasama\nProgram Magang Kerjasama ini dapat diinisiasi oleh:\n● Departemen/Prodi\n○ Departemen/prodi dapat mengajukan inisiasi Magang Kerjasama dengan Mitra\nIndustri/Perusahaan yang sebe",
+    "context_after": "ebelumnya sudah memiliki kerjasama dengan\ndepartemen/prodi.\n○ Departemen/prodi dapat menghubungi Subdit PAK DirPAIP untuk membantu\nproses legal formal PKS Magang).\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0018_0.csv",
+    "page": 18,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Program Magang Kerjasama\nProgram Magang Kerjasama ini dapat diinisiasi oleh:\n● Mitra Industri\n○ Mitra industri yang membuka lowongan magang dapat mengajukan kerja sama\ndengan ITS untuk merekrut mahasi",
+    "context_after": "ini dilakukan dengan berkoordinasi dengan Subdit PK2 dan Subdit\nPAK guna menyusun Perjanjian Kerja Sama PKS Magang yang selanjutkan\nakan dilakukan proses seleksi.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0018_1.csv",
+    "page": 18,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Program Magang Kerjasama\nProgram Magang Kerjasama ini dapat diinisiasi oleh:\n● Mitra Industri\n○ Mitra industri yang membuka lowongan magang dapat mengajukan kerja sama\ndengan ITS untuk merekrut mahasi",
+    "context_after": "ini dilakukan dengan berkoordinasi dengan Subdit PK2 dan Subdit\nPAK guna menyusun Perjanjian Kerja Sama PKS Magang yang selanjutkan\nakan dilakukan proses seleksi.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0019_0.csv",
+    "page": 19,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Program Magang Mandiri\nProgram Magang Mandiri adalah Program magang yang diinisiasi oleh Mahasiswa,\ndimana mahasiswa mencari lowongan magang dan mengajukan magang pada\nIndustri/Perusahaan secara mandi",
+    "context_after": "an,\nsebagai syarat mahasiswa untuk dapat mengikuti Program Magang Konversi SKS.\n● Proses pengajuan surat PKS Magang Mandiri berkoordinasi dengan Subdit PAK\nDirPAIP.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0019_1.csv",
+    "page": 19,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Program Magang Mandiri\nProgram Magang Mandiri adalah Program magang yang diinisiasi oleh Mahasiswa,\ndimana mahasiswa mencari lowongan magang dan mengajukan magang pada\nIndustri/Perusahaan secara mandi",
+    "context_after": "an,\nsebagai syarat mahasiswa untuk dapat mengikuti Program Magang Konversi SKS.\n● Proses pengajuan surat PKS Magang Mandiri berkoordinasi dengan Subdit PAK\nDirPAIP.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0020_0.csv",
+    "page": 20,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Ketentuan Magang Konversi SKS dan SKEM\n● Mahasiswa aktif ITS tingkat Sarjana S1) dan/atau Diploma D4\n● Mahasiswa berada pada minimal semester 6 pada saat pelaksanaan Program\nMagang (pendaftaran dil",
+    "context_after": " setara dengan sudah\nmenempuh (dan lulus) minimal 90 SKS Mata Kuliah wajib (non konversi)\n● Pelaksanaan kegiatan Magang selama minimal 3 bulan dan maksimal 6 bulan.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0021_0.csv",
+    "page": 21,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Ketentuan Magang Konversi SKS\n● Mahasiswa hanya diperkenankan 1 (satu) kali mengambil BKP Bentuk Kegiatan\nPembelajaran) Program Magang selama menjadi mahasiswa (sesuai surat edaran\nWR1 Nomor 757/IT2.",
+    "context_after": "a agar mahasiswa\nmasih bisa melakukan perubahan FRS\n● Berkoordinasi dengan Departemen dan Mitra Industri untuk penyusunan dokumen IA\nImplementation of Arrangement)\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0022_0.csv",
+    "page": 22,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Ketentuan Magang Konversi SKEM\n● Mahasiswa dapat mengambil atau mengikuti Kegiatan Magang ini lebih dari 1 (satu)\nkali\n● Pelaksanaan Magang di luar jam perkuliahan aktif (selama masa libur perkuliahan",
+    "context_after": "selama masa libur perkuliahan\natau mahasiswa dapat mengajukan izin cuti perkuliahan dan/atau mahasiswa\nsemester akhir yang hanya mengambil Mata Kuliah Tugas Akhir).\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0023_0.csv",
+    "page": 23,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Ketentuan Magang Konversi SKS dan SKEM\n● Mahasiswa melalui Departemen WAJIB memiliki PKS sebelum pelaksanaan\nkegiatan magang\n● Mahasiswa TIDAK DIPERBOLEHKAN mengambil MK Reguler selama pelaksanaan\npro",
+    "context_after": "r syarat & ketentuan akan\ndikenakan SANKSI sesuai ketentuan yang berlaku\n● Wajib mengisi SIM Magang my ITS Student Connect untuk pengajuan Konversi alih\nkredit SKS.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0024_0.csv",
+    "page": 24,
+    "table_index_on_page": 0,
+    "rows": 11,
+    "columns": 8,
+    "context_before": "Institut Teknologi Sepuluh Nopember\nMagang DUDI\n(Dunia Usaha Dunia Industri)\nTentang PKS\n(Perjanjian Kerja Sama)",
+    "context_after": "Institut Teknologi Sepuluh Nopember\nMagang DUDI\n(Dunia Usaha Dunia Industri)\nTentang PKS\n(Perjanjian Kerja Sama)"
+  },
+  {
+    "file": "table_p0025_0.csv",
+    "page": 25,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 5,
+    "context_before": "Inisiasi\nMagang\nMandiri\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Inisiasi\nMagang\nMandiri\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0026_0.csv",
+    "page": 26,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 3,
+    "context_before": "PKS yang\nTidak\nDisetujui\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "PKS yang\nTidak\nDisetujui\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0027_0.csv",
+    "page": 27,
+    "table_index_on_page": 0,
+    "rows": 12,
+    "columns": 8,
+    "context_before": "Institut Teknologi Sepuluh Nopember\nMagang DUDI\n(Dunia Usaha Dunia Industri)\nSistem Konversi SKS",
+    "context_after": "Institut Teknologi Sepuluh Nopember\nMagang DUDI\n(Dunia Usaha Dunia Industri)\nSistem Konversi SKS"
+  },
+  {
+    "file": "table_p0028_0.csv",
+    "page": 28,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Sistem Konversi SKS\n● Konversi Utuh\nSistem konversi SKS dari program Magang hanya dapat dilakukan pada semester\nberjalan saja.\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Sistem Konversi SKS\n● Konversi Utuh\nSistem konversi SKS dari program Magang hanya dapat dilakukan pada semester\nberjalan saja.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0028_1.csv",
+    "page": 28,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Sistem Konversi SKS\n● Konversi Utuh\nSistem konversi SKS dari program Magang hanya dapat dilakukan pada semester\nberjalan saja.\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Sistem Konversi SKS\n● Konversi Utuh\nSistem konversi SKS dari program Magang hanya dapat dilakukan pada semester\nberjalan saja.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0029_0.csv",
+    "page": 29,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Sistem Konversi SKS\n● Konversi Tabung\nSistem konversi dapat dilakukan apabila Program Magang berjalan hanya pada\nSemester Genap saja dengan ketentuan:\n○ Jumlah konversi pada semester genap adalah mini",
+    "context_after": "lakukan pada semester gasal (di tahun yang sama).\n○ Mahasiswa tidak diperbolehkan mengambil atau mengikuti program magang\nDUDI pada semester gasal (tahun yang sama)\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0030_0.csv",
+    "page": 30,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Sistem Konversi SKS\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Sistem Konversi SKS\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0031_0.csv",
+    "page": 31,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 3,
+    "context_before": "● MK Inti : syarat bobot\nkesamaan CPMK Wajib\nminimal 80% untuk mencapai\nPemilihan MK\nCPL Prodi. Departemen harus\nKonversi\nmembuat Matriks Kesamaan\nCPMK minimal 80% untuk\nsetiap mitra program.a\n● MK No",
+    "context_after": "CPMK boleh tidak\nminimal 80% untuk mencapai\nkompetensi tambahan MK\nPilihan, MK Pengayaan)\n● MK Umum : tanpa syarat\nCPMK minimal untuk mencapai\nkompetensi tambahan.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0031_1.csv",
+    "page": 31,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "● MK Inti : syarat bobot\nkesamaan CPMK Wajib\nminimal 80% untuk mencapai\nPemilihan MK\nCPL Prodi. Departemen harus\nKonversi\nmembuat Matriks Kesamaan\nCPMK minimal 80% untuk\nsetiap mitra program.a\n● MK No",
+    "context_after": "CPMK boleh tidak\nminimal 80% untuk mencapai\nkompetensi tambahan MK\nPilihan, MK Pengayaan)\n● MK Umum : tanpa syarat\nCPMK minimal untuk mencapai\nkompetensi tambahan.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0032_0.csv",
+    "page": 32,
+    "table_index_on_page": 0,
+    "rows": 3,
+    "columns": 6,
+    "context_before": "Contoh\nKonversi\nSKS\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Contoh\nKonversi\nSKS\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0033_0.csv",
+    "page": 33,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 3,
+    "context_before": "MK Umum\nMB-KM\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "MK Umum\nMB-KM\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0034_0.csv",
+    "page": 34,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Pemetaan\nMK Umum\nMB-KM ke\nBKP\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Pemetaan\nMK Umum\nMB-KM ke\nBKP\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0035_0.csv",
+    "page": 35,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "MK Umum yang Bisa dan Tidak Bisa\ndikonversi\n● Pancasila 2 sks (wajib ambil kuliah offline)\n● Agama 2 sks (wajib ambil kuliah offline)\n● PTEIC 2 sks (wajib ambil kuliah)\n● Kewirausahaan berbasis teknol",
+    "context_after": " teknologi dan transformasi digital 3 sks (bisa dikonversi)\n● Kewarganegaraan 2 sks (bisa dikonversi)\n*) Jika belum diambil/belum lulus, maka utamakan daftar MK tsb\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0036_0.csv",
+    "page": 36,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 3,
+    "context_before": "Paket\nKonversi\nMagang\n*) MK Wajib Departemen\n● Wajib ada kemiripan\nmin. 80% dari CPMK\n● Nilai = % kemiripan x\nNilai transkrip MBKM\n**) MK Pilihan Departemen\n● Nilai = % kemiripan x\nNilai transkrip MBK",
+    "context_after": "artemen\n● Wajib ada kemiripan\nmin. 80% dari CPMK\n● Nilai = % kemiripan x\nNilai transkrip MBKM\n**) MK Pilihan Departemen\n● Nilai = % kemiripan x\nNilai transkrip MBKM\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0037_0.csv",
+    "page": 37,
+    "table_index_on_page": 0,
+    "rows": 12,
+    "columns": 8,
+    "context_before": "Institut Teknologi Sepuluh Nopember\nMagang DUDI\n(Dunia Usaha Dunia Industri)\nAlur dan Timeline",
+    "context_after": "Institut Teknologi Sepuluh Nopember\nMagang DUDI\n(Dunia Usaha Dunia Industri)\nAlur dan Timeline"
+  },
+  {
+    "file": "table_p0038_0.csv",
+    "page": 38,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nDeadline Mencari perusahaan/mitra yang dituju\nPengajuan Surat\nBerikut adalah daftar perusahaan/mitra yang sudah memiliki PKS dengan\nPengantar\nITS, sehingga bisa dijadikan opsi untuk ",
+    "context_after": "\ndiperbolehkan).\nhttps://its.id/DaftarPKSMagang\n*) Periode Program Magang SEMESTER GENAP : JANUARI  JUNI\n*) Periode Program Magang SEMESTER GASAL : JULI  DESEMBER\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0039_0.csv",
+    "page": 39,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nDeadline Mencari perusahaan/mitra yang dituju\nPengajuan Surat\n1. Mahasiswa meminta form Surat Pengantar Magang (softfile) dari\nPengantar\nDepartemen ke Mbak Jihan\nMagang:\n20 Juni 2025",
+    "context_after": "lam 12  24 jam, akan otomatis terkirim ke MyITS Office Pemohon\n**) Jika masih ada PKS yang berlaku (https://its.id/DaftarPKSMagang), tidak perlu mengurus PKS lagi\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0040_0.csv",
+    "page": 40,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nDeadline Mencari perusahaan/mitra yang dituju\nPengajuan Surat\nCatatan:\nPengantar\nMagang: ● Tidak diperkenankan mengajukan surat pengantar magang lebih dari\n20 Juni 2025 20 Juni 2025\n",
+    "context_after": " 2025\n● Mahasiswa hanya boleh mengajukan surat pengantar magang lagi, jika\nada bukti tidak diterima magang di tempat sebelumnya (dengan syarat\nsebelum 20 Juni 2025\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0041_0.csv",
+    "page": 41,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nJika Perusahaan sudah memiliki PKS dengan ITS\n(https://its.id/DaftarPKSMagang)\nDeadline Konfirmasi ke Mbak Jihan\nKonfirmasi\nApabila pengajuan magang diterima, segera serahkan soft fi",
+    "context_after": "25\n2. Pakta Integritas Template di web PK2\n3. Surat Izin Orang Tua Template di web PK2.\nDokumen-dokumen diatas dikirimkan dalam bentuk zip/rar ke WA Mbak Jihan.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0041_2.csv",
+    "page": 41,
+    "table_index_on_page": 2,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Alur dan Timeline\nJika Perusahaan sudah memiliki PKS dengan ITS\n(https://its.id/DaftarPKSMagang)\nDeadline Konfirmasi ke Mbak Jihan\nKonfirmasi\nApabila pengajuan magang diterima, segera serahkan soft fi",
+    "context_after": "25\n2. Pakta Integritas Template di web PK2\n3. Surat Izin Orang Tua Template di web PK2.\nDokumen-dokumen diatas dikirimkan dalam bentuk zip/rar ke WA Mbak Jihan.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0042_0.csv",
+    "page": 42,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nJika Perusahaan belum memiliki PKS dengan ITS\nDeadline PKS Konfirmasi ke Mbak Jihan\nDiisi oleh Mitra:\nApabila pengajuan magang diterima & PKS telah diisi oleh mitra, segera\n18 Juli 2",
+    "context_after": "mitra\n3. Pakta Integritas Template di web PK2\n4. Surat Izin Orang Tua Template di web PK2.\nKe-4 dokumen diatas dikirimkan dalam bentuk zip/rar ke WA Mbak Jihan.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0042_1.csv",
+    "page": 42,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Alur dan Timeline\nJika Perusahaan belum memiliki PKS dengan ITS\nDeadline PKS Konfirmasi ke Mbak Jihan\nDiisi oleh Mitra:\nApabila pengajuan magang diterima & PKS telah diisi oleh mitra, segera\n18 Juli 2",
+    "context_after": "mitra\n3. Pakta Integritas Template di web PK2\n4. Surat Izin Orang Tua Template di web PK2.\nKe-4 dokumen diatas dikirimkan dalam bentuk zip/rar ke WA Mbak Jihan.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0043_0.csv",
+    "page": 43,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nJika Perusahaan belum memiliki PKS dengan ITS\nDeadline PKS Pengurusan PKS\nDitandatangani\n1. PKS magang yang telah diisi mitra akan diteruskan Departemen ke\nMitra:\npihak ITS untuk dit",
+    "context_after": "uan PKS tidak dapat dipastikan, mahasiswa disarankan untuk\nmengalokasikan waktu cadangan sebelum batas akhir pengumpulan. Hindari pengajuan\nmendekati tenggat waktu.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0043_1.csv",
+    "page": 43,
+    "table_index_on_page": 1,
+    "rows": 2,
+    "columns": 1,
+    "context_before": "Alur dan Timeline\nJika Perusahaan belum memiliki PKS dengan ITS\nDeadline PKS Pengurusan PKS\nDitandatangani\n1. PKS magang yang telah diisi mitra akan diteruskan Departemen ke\nMitra:\npihak ITS untuk dit",
+    "context_after": "uan PKS tidak dapat dipastikan, mahasiswa disarankan untuk\nmengalokasikan waktu cadangan sebelum batas akhir pengumpulan. Hindari pengajuan\nmendekati tenggat waktu.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0044_0.csv",
+    "page": 44,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nJika Perusahaan belum memiliki PKS dengan ITS\nPengurusan PKS\nDeadline PKS\n3a. Apabila draft PKS tsb sudah disetujui oleh mitra, mitra melakukan tanda\nditandatangani\ntangan basah.\nmit",
+    "context_after": "stempel)\nHard file PKS Final yang sudah ditandatangani oleh mitra, diserahkan\nkepada Mbak Jihan segera\nDeadline PKS sudah ditandatangani mitra adalah 1 Agustus 2025\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0044_1.csv",
+    "page": 44,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Alur dan Timeline\nJika Perusahaan belum memiliki PKS dengan ITS\nPengurusan PKS\nDeadline PKS\n3a. Apabila draft PKS tsb sudah disetujui oleh mitra, mitra melakukan tanda\nditandatangani\ntangan basah.\nmit",
+    "context_after": "stempel)\nHard file PKS Final yang sudah ditandatangani oleh mitra, diserahkan\nkepada Mbak Jihan segera\nDeadline PKS sudah ditandatangani mitra adalah 1 Agustus 2025\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0045_0.csv",
+    "page": 45,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nJika Perusahaan belum memiliki PKS dengan ITS\nPengurusan PKS\nDeadline PKS\n3b. Apabila mitra masih belum setuju, maka proses diulangi kembali\nditandatangani\n(mahasiswa mengirim draft ",
+    "context_after": "25, maka tidak bisa konversi SKS *).\n*) Pilihannya:\n1. Tidak usah magang dan ambil MK reguler departemen, atau\n2. Mengajukan cuti dan melakukan magang konversi SKEM\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0045_1.csv",
+    "page": 45,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Alur dan Timeline\nJika Perusahaan belum memiliki PKS dengan ITS\nPengurusan PKS\nDeadline PKS\n3b. Apabila mitra masih belum setuju, maka proses diulangi kembali\nditandatangani\n(mahasiswa mengirim draft ",
+    "context_after": "25, maka tidak bisa konversi SKS *).\n*) Pilihannya:\n1. Tidak usah magang dan ambil MK reguler departemen, atau\n2. Mengajukan cuti dan melakukan magang konversi SKEM\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0046_0.csv",
+    "page": 46,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nDeadline Pengurusan Konversi SKS di Departemen\nPermohonan\nApabila PKS telah disetujui/ditandatangani oleh mitra dan hard file diserahkan\nAlih Kredit:\nkepada Mbak Jihan, maka:\n15 Agus",
+    "context_after": " mencetak form alih kredit yang telah\nditandatangani (basah / digital ber-barcode) dan menyerahkan ke Mbak\nJihan, scan form alih kredit dikumpulkan pada google form\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0046_1.csv",
+    "page": 46,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 3,
+    "context_before": "Alur dan Timeline\nDeadline Pengurusan Konversi SKS di Departemen\nPermohonan\nApabila PKS telah disetujui/ditandatangani oleh mitra dan hard file diserahkan\nAlih Kredit:\nkepada Mbak Jihan, maka:\n15 Agus",
+    "context_after": " mencetak form alih kredit yang telah\nditandatangani (basah / digital ber-barcode) dan menyerahkan ke Mbak\nJihan, scan form alih kredit dikumpulkan pada google form\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0047_0.csv",
+    "page": 47,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nDeadline Mengisi Google Form Alih Kredit AWAL\nPermohonan\nAlih Kredit:\nhttps://intip.in/rencanaMBKMmahasiswaDTI\n15 Agustus\n2025\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Alur dan Timeline\nDeadline Mengisi Google Form Alih Kredit AWAL\nPermohonan\nAlih Kredit:\nhttps://intip.in/rencanaMBKMmahasiswaDTI\n15 Agustus\n2025\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0047_1.csv",
+    "page": 47,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Alur dan Timeline\nDeadline Mengisi Google Form Alih Kredit AWAL\nPermohonan\nAlih Kredit:\nhttps://intip.in/rencanaMBKMmahasiswaDTI\n15 Agustus\n2025\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Alur dan Timeline\nDeadline Mengisi Google Form Alih Kredit AWAL\nPermohonan\nAlih Kredit:\nhttps://intip.in/rencanaMBKMmahasiswaDTI\n15 Agustus\n2025\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0048_0.csv",
+    "page": 48,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\n12 September Pelaksanaan Magang\n2025\n● Periode Magang 3  6 Bulan (tidak boleh kurang, tidak boleh lebih).\n● Tanggal mulai magang TIDAK BOLEH LEBIH DARI TANGGAL 12\nSEPTEMBER 2025 (mi",
+    "context_after": "nt Connect, mahasiswa\nWAJIB melengkapi dan mengisi data yang tersedia (termasuk\npemetaan MK konversi sesuai dengan MK konversi yang disetujui\npada Form Alih Kredit)\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0048_1.csv",
+    "page": 48,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Alur dan Timeline\n12 September Pelaksanaan Magang\n2025\n● Periode Magang 3  6 Bulan (tidak boleh kurang, tidak boleh lebih).\n● Tanggal mulai magang TIDAK BOLEH LEBIH DARI TANGGAL 12\nSEPTEMBER 2025 (mi",
+    "context_after": "nt Connect, mahasiswa\nWAJIB melengkapi dan mengisi data yang tersedia (termasuk\npemetaan MK konversi sesuai dengan MK konversi yang disetujui\npada Form Alih Kredit)\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0049_0.csv",
+    "page": 49,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Alur dan Timeline\nAkhir SELESAI Kegiatan Magang\nSemester\n● Pastikan telah melengkapi seluruh berkas yang diperlukan pada SIM\n12 Desember\nMagang Student Connect\n2025\n● Cetak ulang Form alih kredit yang",
+    "context_after": "egiatan Form alih kredit yang telah\ndisetujui Bu Hafara dan Dosen Wali, logbook, laporan akhir, transkrip nilai,\ndll) ke link:\nhttps://intip.in/submitalihkreditDTI\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0050_0.csv",
+    "page": 50,
+    "table_index_on_page": 0,
+    "rows": 4,
+    "columns": 5,
+    "context_before": "Link\nPakta Integritas ITS Program Magang DUDI\nhttps://its.id/PaktaIntegritas_MagangITS\nSurat Persetujuan Orang Tua untuk Program Magang DUDI\nhttps://its.id/SuratPersetujuanOT_Magang\nLogbook Mingguan",
+    "context_after": "ngguan untuk Program Magang DUDI\nhttps://its.id/LogbookMingguanMagang_ITS\nLembar Penilaian Magang Mahasiswa untuk Mitra:\nhttps://its.id/LembarPenilaianMagang_Mitra\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0051_0.csv",
+    "page": 51,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Link IA Program Magang MBKM\n*) Implementation Arrangement IA) informasi menyusul\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Link IA Program Magang MBKM\n*) Implementation Arrangement IA) informasi menyusul\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0051_1.csv",
+    "page": 51,
+    "table_index_on_page": 1,
+    "rows": 2,
+    "columns": 1,
+    "context_before": "Link IA Program Magang MBKM\n*) Implementation Arrangement IA) informasi menyusul\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Link IA Program Magang MBKM\n*) Implementation Arrangement IA) informasi menyusul\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0052_0.csv",
+    "page": 52,
+    "table_index_on_page": 0,
+    "rows": 8,
+    "columns": 8,
+    "context_before": "Institut Teknologi Sepuluh Nopember\nPrestasi",
+    "context_after": "Institut Teknologi Sepuluh Nopember\nPrestasi"
+  },
+  {
+    "file": "table_p0053_0.csv",
+    "page": 53,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Prestasi yang diakui\n(Perek ITS No 7 Tahun 2023)\nJuara 1, 2, 3, dan Finalis untuk kompetisi yang diadakan oleh:\n1. Kementerian Belmawa)\n2. Lomba Mandiri Bereputasi, dengan kategori:\na. Skala Nasional",
+    "context_after": ", 3, dan Finalis untuk kompetisi yang diadakan oleh:\n1. Kementerian Belmawa)\n2. Lomba Mandiri Bereputasi, dengan kategori:\na. Skala Nasional\nb. Skala Internasional\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0054_0.csv",
+    "page": 54,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Skala Kompetisi\n1. Skala Nasional\nKegiatan kemahasiswaan dikatakan berskala nasional apabila kegiatan tersebut\ndiikuti paling sedikit 5 (lima) propinsi.\n2. Skala Internasional\nKegiatan kemahasiswaan d",
+    "context_after": "pabila kegiatan\ntersebut diikuti oleh sekurang-kurangnya diikuti oleh Perguruan Tinggi yang\nberasal dari minimal 3 (tiga) negara berbeda diluar penyelenggara lomba.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0055_0.csv",
+    "page": 55,
+    "table_index_on_page": 0,
+    "rows": 2,
+    "columns": 7,
+    "context_before": "Kompetisi Belmawa\nKompetisi bergengsi tingkat\nnasional yang diselenggarakan\noleh Direktorat Jenderal\nPendidikan Tinggi, Riset, dan\nTeknologi Ditjen Diktiristek)\nmelalui Direktorat Pembelajaran\ndan Ke",
+    "context_after": "g diselenggarakan\noleh Direktorat Jenderal\nPendidikan Tinggi, Riset, dan\nTeknologi Ditjen Diktiristek)\nmelalui Direktorat Pembelajaran\ndan Kemahasiswaan Belmawa).\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0055_1.csv",
+    "page": 55,
+    "table_index_on_page": 1,
+    "rows": 6,
+    "columns": 5,
+    "context_before": "Kompetisi Belmawa\nKompetisi bergengsi tingkat\nnasional yang diselenggarakan\noleh Direktorat Jenderal\nPendidikan Tinggi, Riset, dan\nTeknologi Ditjen Diktiristek)\nmelalui Direktorat Pembelajaran\ndan Ke",
+    "context_after": "g diselenggarakan\noleh Direktorat Jenderal\nPendidikan Tinggi, Riset, dan\nTeknologi Ditjen Diktiristek)\nmelalui Direktorat Pembelajaran\ndan Kemahasiswaan Belmawa).\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0056_0.csv",
+    "page": 56,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Persyaratan Konversi Prestasi\n● Mahasiswa aktif\n● Memiliki Surat Tugas dari direktorat yang mengurusi kemahasiswaan / dekan\nuntuk mengikuti kompetisi tersebut\n● Masa berlaku prestasi yang dapat dikonv",
+    "context_after": "elama 1 (satu) tahun.\n● Mahasiswa wajib berdiskusi dengan Dosen Tim Review Prodi dan Dosen Wali\nuntuk memperoleh persetujuan terhadap mata kuliah konversi prestasi.\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0057_0.csv",
+    "page": 57,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Dokumen Kelengkapan Konversi\nPrestasi\n1. Form Alih Kredit AK1) yang sudah ditandatangani (tanda tangan basah atau tanda\ntangan elektronik terverifikasi QR code) oleh Dosen Tim Review dan Dosen Wali\n",
+    "context_after": "creenshot Bukti Pengisian atau Validasi di Student Connect ITS atas Prestasi yang\ndiraih\n7. Foto Penyerahan Penghargaan Kompetisi\nintip.in/submitkonversiprestasiDTI\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0057_1.csv",
+    "page": 57,
+    "table_index_on_page": 1,
+    "rows": 1,
+    "columns": 1,
+    "context_before": "Dokumen Kelengkapan Konversi\nPrestasi\n1. Form Alih Kredit AK1) yang sudah ditandatangani (tanda tangan basah atau tanda\ntangan elektronik terverifikasi QR code) oleh Dosen Tim Review dan Dosen Wali\n",
+    "context_after": "creenshot Bukti Pengisian atau Validasi di Student Connect ITS atas Prestasi yang\ndiraih\n7. Foto Penyerahan Penghargaan Kompetisi\nintip.in/submitkonversiprestasiDTI\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0058_0.csv",
+    "page": 58,
+    "table_index_on_page": 0,
+    "rows": 2,
+    "columns": 4,
+    "context_before": "Paket\nKonversi\nPrestasi\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Paket\nKonversi\nPrestasi\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0059_0.csv",
+    "page": 59,
+    "table_index_on_page": 0,
+    "rows": 2,
+    "columns": 4,
+    "context_before": "Paket\nKonversi\nPrestasi\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Paket\nKonversi\nPrestasi\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0060_0.csv",
+    "page": 60,
+    "table_index_on_page": 0,
+    "rows": 2,
+    "columns": 4,
+    "context_before": "Paket\nKonversi\nPrestasi\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Paket\nKonversi\nPrestasi\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0061_0.csv",
+    "page": 61,
+    "table_index_on_page": 0,
+    "rows": 1,
+    "columns": 4,
+    "context_before": "Paket\nKonversi\nPrestasi\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Paket\nKonversi\nPrestasi\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "table_p0062_0.csv",
+    "page": 62,
+    "table_index_on_page": 0,
+    "rows": 4,
+    "columns": 6,
+    "context_before": "Q n A\nInstitut Teknologi Sepuluh Nopember",
+    "context_after": "Q n A\nInstitut Teknologi Sepuluh Nopember"
+  },
+  {
+    "file": "img_p0001_00_ocr.csv",
+    "page": 1,
+    "table_index_on_page": 83,
+    "rows": 3,
+    "columns": 2,
+    "source_image": "img_p0001_00.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0001_02_ocr.csv",
+    "page": 1,
+    "table_index_on_page": 84,
+    "rows": 3,
+    "columns": 7,
+    "source_image": "img_p0001_02.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0014_00_ocr.csv",
+    "page": 14,
+    "table_index_on_page": 85,
+    "rows": 2,
+    "columns": 5,
+    "source_image": "img_p0014_00.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0025_04_ocr.csv",
+    "page": 25,
+    "table_index_on_page": 86,
+    "rows": 6,
+    "columns": 5,
+    "source_image": "img_p0025_04.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0033_04_ocr.csv",
+    "page": 33,
+    "table_index_on_page": 87,
+    "rows": 20,
+    "columns": 5,
+    "source_image": "img_p0033_04.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0034_04_ocr.csv",
+    "page": 34,
+    "table_index_on_page": 88,
+    "rows": 20,
+    "columns": 11,
+    "source_image": "img_p0034_04.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0051_05_ocr.csv",
+    "page": 51,
+    "table_index_on_page": 89,
+    "rows": 3,
+    "columns": 8,
+    "source_image": "img_p0051_05.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0055_05_ocr.csv",
+    "page": 55,
+    "table_index_on_page": 90,
+    "rows": 20,
+    "columns": 3,
+    "source_image": "img_p0055_05.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0062_00_ocr.csv",
+    "page": 62,
+    "table_index_on_page": 91,
+    "rows": 8,
+    "columns": 3,
+    "source_image": "img_p0062_00.png",
+    "method": "ocr_table_image"
+  }
+]

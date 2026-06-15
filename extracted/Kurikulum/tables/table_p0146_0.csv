@@ -1,0 +1,27 @@
+,,,"Capable of designing, integrating, and managing hardware and software platforms or components using integrative
+programming and big data to support network-based applications and databases.",,
+,CPL-7,,"Mampu merancang, membangun, mengelola aplikasi berbasis komputer menggunakan layanan awan untuk memenuhi
+kebutuhan organisasi.
+Capable of designing, building, and managing computer-based applications using cloud services to meet organizational needs.",,
+,,Capaian Pembelajaran Mata Kuliah (CPMK),,,
+,,Course Learning Outcomes (CLO),,,
+,CPMK-1,,"Mahasiswa mampu memahami metodologi pengembangan lunak (analisa, design, coding, testing, dokumentasi) dan
+menerapkan metodologi tersebut pada persoalan-persoalan sederhana.
+Students are able to understand software development methodologies (analysis, design, coding, testing, documentation) and
+apply these methodologies to simple problems.",,
+,CPMK-2,,"Mahasiswa mampu menerjemahkan desain menjadi algoritma dengan benar dan terstruktur.
+Students are able to translate designs into algorithms correctly and structured.",,
+,CPMK-3,,"Mahasiswa mampu merancang program terstruktur secara modular dengan pendekatan top-down menggunakan fungsi-
+fungsi dalam bahasa C.
+Students are able to design modular structured programs with a top-down approach using functions in C language.",,
+,CPMK-4,,"Mahasiswa mampu melakukan proses debugging dan pengujian.
+Students are able to perform the process of debugging and testing.",,
+,CPMK-5,,"Mahasiswa mampu berpikir komprehensif dalam merancang dan mengimplementasi program dalam bahasa C.
+Students are able to think comprehensively in designing and implementing programs in C language.",,
+,CPMK-6,,"Mahasiswa mampu berkomunikasi dan bekerja sama dalam sebuah tim melalui mekanisme dokumentasi program.
+Students are able to communicate and work together in a team through program documentation mechanism.",,
+,,,"Matrik CPL – CPMK
+PLO – CLO Mapping
+CPMK CPL-5 CPL-6 CPL-7 Bobot
+CPMK-1 V 20%
+CPMK-2 V 20%",,

@@ -1,0 +1,18 @@
+Rencana Evaluasi,CPMK-1,CPMK-2,CPMK-3,CPMK-4,CPMK-5,Bobot
+"Proyek 1
+Project 1",V (5%),V (10%),,,,
+,,,,,,15%
+,,,,,,
+"Proyek 2
+Project 2",V (5%),,V (15%),,,
+,,,,,,20%
+,,,,,,
+"Proyek 3
+Project 3",V (5%),,,V (20%),,
+,,,,,,25%
+,,,,,,
+"Proyek Akhir
+Final Project",V (5%),V (5%),V (10%),V (10%),V (10%),
+,,,,,,40%
+,,,,,,
+Bobot CPL,20%,15%,25%,30%,10%,100%

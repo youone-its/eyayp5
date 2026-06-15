@@ -1,0 +1,26 @@
+"Deskripsi Singkat MK
+Course Description","Mata kuliah ini mengenalkan dunia quantum computing kepada siswa, memberikan bekal pemahaman konsep dasar, algoritma quantum
+dan juga pemrograman quantum untuk aplikasi kriptografi, quantum machine learning. dalam konteks cybersecurity.
+This course introduces students to the world of quantum computing, providing an understanding of basic concepts, quantum algorithms and
+also quantum programming for cryptographic applications, quantum machine learning. in the context of cybersecurity.",,,
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Materi Pembelajaran:
+1. Essential Mathematics for Quantum Computing: Aljabar Linear, matrix, dll
+2. Basics of quantum information: Qubit, Gate operations, dll
+3. Fundamentals of quantum algorithms: Grover, Shor
+4. Quantum cryptography: QKD, dll
+5. Qiskit & IBM Quantum
+6. Quantum Machine Learning: VQC, Hybrid Deep Learning",,,
+"Pustaka
+References",,Utama :,,
+,"• Introduction to Quantum Computing, Springer, 2024
+• Quantum Computing, Springer, 2024
+• Concise Guide to Quantum Machine Learning, Springer, 2023
+• Quantum Computing in Cybersecurity, Wiley 2023",,,
+,,Pendukung :,,
+,Related papers,,,
+"Dosen Pengampu
+Lecturers","Hatma Suryotrisongko, S.Kom., M.Eng., Ph.D.",,,
+"Mata Kuliah Syarat
+Prerequisites",-,,,

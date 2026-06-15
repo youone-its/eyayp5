@@ -1,0 +1,29 @@
+"Deskripsi Singkat MK
+Course Description","Mata kuliah ini membahas mengenai malware analysis dan threat intelligence. Analisis malware adalah studi atau proses menentukan
+fungsionalitas, asal, dan potensi dampak dari sampel malware tertentu seperti virus, worm, trojan horse, rootkit, atau backdoor. Kelas ini
+juga membekali siswa dengan pengetahuan dalam menemukan, meneliti, dan menilai ancaman dan perdagangan musuh, penerapan
+praktis intelijen dalam berbagai fungsi dan inisiatif operasional, dan melakukan aktivitas peningkatan berkelanjutan pada proses,
+prosedur, metode, dan peralatan.
+This course discusses malware analysis and threat intelligence. Malware analysis is the study or process of determining the functionality,
+origin, and potential impact of a particular malware sample such as a virus, worm, Trojan horse, rootkit, or backdoor. This class also provides
+students with knowledge in discovering, researching, and assessing enemy threats and trade, practical application of intelligence in a variety
+of operational functions and initiatives, and conducting continuous improvement activities on processes, procedures, methods, and equipment.",,,
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Malware & Attack Technologies:
+1. Technical details of exploits and distributed malicious systems, together with associated discovery and analysis approaches.
+Adversarial Behaviours:
+1. The motivations, behaviours, & methods used by attackers, including malware supply chains, attack vectors, and money transfers.
+Threat Intelligence:
+1. Introduction to Threat Intelligence
+2. Cyber Threats and Kill Chain Methodology
+3. Requirements, Planning, Direction, and Review
+4. Data Collection and Processing
+5. Data Analysis
+6. Intelligence Reporting and Dissemination",,,
+"Pustaka
+References",,Utama :,,
+,"• Cyber Malware, Apress 2024
+• Malware Analysis Using Artificial Intelligence and Deep Learning, Apress 202
+• Malware Analysis and Detection Engineering, Apress 2020
+• CyBOK - The Cyber Security Body Of Knowledge - https://www.cybok.org/:",,,

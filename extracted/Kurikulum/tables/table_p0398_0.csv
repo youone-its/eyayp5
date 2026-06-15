@@ -1,0 +1,31 @@
+"Deskripsi Singkat MK
+Course Description","Mata kuliah Pemrograman Mobile memberikan pemahaman mendalam tentang konsep-konsep dasar dalam pengembangan aplikasi
+multi-platform menggunakan Flutter dan Dart, yang mendukung sistem operasi Android dan iOS. Mahasiswa akan belajar tentang siklus
+hidup aplikasi, antarmuka pengguna pada aplikasi mobile, integrasi basis data, serta pengujian aplikasi menggunakan teknologi tersebut.
+Selain itu, mereka juga akan diperkenalkan dengan alat pengembangan utama seperti Flutter, Dart, dan IDE seperti Visual Studio Code
+serta prinsip-prinsip desain responsif untuk menciptakan pengalaman pengguna yang optimal di berbagai perangkat.
+The Mobile Programming course provides a deep understanding of fundamental concepts in developing cross-platform applications using
+Flutter and Dart, which support the Android and iOS operating systems. Students will learn about the application lifecycle, user interface in
+mobile applications, database integration, and application testing using these technologies. Additionally, they will be introduced to key
+development tools such as Flutter, Dart, and IDEs like Visual Studio Code, as well as responsive design principles to create optimal user
+experiences across various devices."
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Materi Pembelajaran:
+• Pemrograman Mobile Multi-Platform
+• Setup Flutter dan Dart
+• Flutter & Dart dasar
+• Debugging
+• Menambah interaksi, adaptabilitas, dan responsivitas aplikasi
+• Menambah fitur multi-screen dan animasi
+• Menambah input pengguna dalam bentuk form
+• Menambah back-end, HTTP request, dan integrasi database
+• Menggunakan fitur-fitur native (misal: kamera, lokasi, sensor, notifikasi, autentikasi penggun, dll)
+• Pengujian aplikasi
+Course Materials:
+• Multi-Platform Mobile Programming
+• Flutter and Dart setup
+• Basic Flutter & Dart
+• Debugging
+• Increases interaction, adaptability, and responsiveness of applications
+• Added multi-screen and animation features"

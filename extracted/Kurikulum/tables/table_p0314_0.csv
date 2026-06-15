@@ -1,0 +1,31 @@
+"Deskripsi Singkat MK
+Course Description","Mata kuliah Big Data dan Data Lakehouse membahas konsep dan teknologi terkini dalam pengelolaan dan analisis data berskala besar.
+Mahasiswa akan memperoleh pemahaman mendalam tentang pengolahan Big Data dan implementasi Data Lakehouse, dua aspek krusial
+dalam ekosistem informasi digital saat ini. Di akhir perkuliahan, mahasiswa diharapkan dapat menggunakan berbagai jenis teknologi Big
+Data dan Data Lakehouse untuk mengelola dan menganalisis data berskala besar, menjadikan mereka siap menghadapi tantangan di
+dunia industri yang semakin terhubung dan berkembang pesat.
+The Big Data and Data Lakehouse courses discuss the latest concepts and technologies in large-scale data management and analysis. Students
+will gain an in-depth understanding of Big Data processing and Data Lakehouse implementation, two crucial aspects in today's digital
+information ecosystem. By the end of the course, students are expected to be capable of using various types of Big Data and Data Lakehouse
+technologies to manage and analyze large-scale data, preparing them to confront challenges in an increasingly connected and rapidly
+evolving industrial world."
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Materi Pembelajaran:
+1. Konsep dasar Big data dan Data lakehouse
+2. Ekosistem Apache Hadoop untuk Big Data
+3. Komponen utama infrastruktur Hadoop
+4. Analisis Big Data dengan Pig dan Spark
+5. Penyimpanan data relasional dengan Hadoop
+6. Penyimpanan data non-relasional dengan Hadoop
+7. Query data interaktif
+8. Mengelola Cluster
+9. Memasukkan data ke dalam Cluster
+10. Analisis Data Streaming
+11. Implementasi Data Lakehouse
+Course Materials:
+1. Basic concepts of Big data and Data lakehouse
+2. Apache Hadoop Ecosystem for Big Data
+3. Main components of Hadoop infrastructure
+4. Big Data Analysis with Pig and Spark
+5. Relational data storage with Hadoop"

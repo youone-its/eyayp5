@@ -1,0 +1,29 @@
+,CPL-8,,"Mampu merancang, membangun dan mengelola sistem cerdas dan peralatan elektronik berbasis sensor yang terkoneksi
+dengan internet untuk mempercepat, dan mempermudah penyampaian informasi.
+Capable of designing, building, and managing intelligent systems and sensor-based electronic equipment connected to the
+internet to speed up and simplify the delivery of information.",,
+,,Capaian Pembelajaran Mata Kuliah (CPMK),,,
+,,Course Learning Outcomes (CLO),,,
+,CPMK-1,,"Mahasiswa mampu menjelaskan konsep keamanan IoT dan kota cerdas.
+Students are able to explain IoT and smart city security concept.",,
+,CPMK-2,,"Mahasiswa mampu menjelaskan kerentanan-kerentanan pada IoT dan kota cerdas.
+Students are able to explain vulnerabilities in IoT and smart city.",,
+,CPMK-3,,"Mahasiswa mampu mengamankan IoT dan kota cerdas.
+Students are able to secure the IoT and smart city.",,
+,,,"Matrik CPL – CPMK
+PLO – CLO Mapping
+CPMK CPL-5 CPL-8 Bobot
+CPMK-1 V V 20%
+CPMK-2 V V 40%
+CPMK-3 V V 40%
+Bobot CPL 50% 50% 100%
+Rencana Evaluasi CPMK-1 CPMK-2 CPMK-3 Bobot
+Tugas 1
+V (10%) V (10%) 20%
+Assignment 1
+ETS
+V (10%) V (10%) 20%
+Mid-Term Evaluation
+Tugas 2
+V (10%) V (20%) 30%
+Assignment 2",,

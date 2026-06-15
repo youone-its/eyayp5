@@ -1,0 +1,53 @@
+,,,,,,,"pertukaran kunci
+Diffie-Hellman
+• Sequence of bits and
+operations,
+Encryption
+algorithm with
+simple XOR
+• Stream-ciper and
+Block-ciper in DES,
+RC4 and AES
+cryptographic
+algorithms
+• RSA, ElGamal and
+Knapsack public key
+cryptography
+algorithms, Diffie-
+Hellman key
+exchange algorithm",,
+8,,Evaluasi Tengah Semester,,,,,,,25%
+,,Mid-Term Evaluation,,,,,,,
+9-11,"Mahasiswa mampu
+memahami dan
+mengimplementasikan
+pembangkit bilangan acak,
+Fungsi Hash satu arah dan
+digital signature.
+Students are able to
+understand and implement",,"Ketepatan dalam
+menjelaskan dan
+mengimplementasik
+an pembangkit
+bilangan acak, Fungsi
+Hash satu arah dan
+digital signature","Asesmen 3
+Third Assessment","Bentuk pembelajaran:
+• Kuliah
+• Diskusi interaktif
+• Scaffolding
+• Interactive discussion
+Metode pembelajaran:
+• Teacher talks","Bentuk
+pembelajaran:
+• Reading
+comprehension
+• Self-directed
+learning
+Estimasi waktu:","• Pembangkit
+bilangan acak yang
+aman untuk
+kriptografi, CSPRNG
+berbasis algoritma
+RSA, CSPRNG
+berbasis Chaos",,5%

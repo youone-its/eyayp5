@@ -1,0 +1,27 @@
+,CPL-6,,"Mampu merancang, mengintegrasikan, dan mengelola platform atau komponen perangkat keras maupun perangkat lunak
+menggunakan pemrograman integratif dan big data untuk mendukung aplikasi dan basis data berbasis jaringan.
+Capable of designing, integrating, and managing hardware and software platforms or components using integrative
+programming and big data to support network-based applications and databases.",,
+,CPL-7,,"Mampu merancang, membangun, mengelola aplikasi berbasis komputer menggunakan layanan awan untuk memenuhi
+kebutuhan organisasi.
+Capable of designing, building, and managing computer-based applications using cloud services to meet organizational needs.",,
+,CPL-8,,"Mampu merancang, membangun dan mengelola sistem cerdas dan peralatan elektronik berbasis sensor yang terkoneksi
+dengan internet untuk mempercepat, dan mempermudah penyampaian informasi.
+Capable of designing, building, and managing intelligent systems and sensor-based electronic equipment connected to the
+internet to speed up and simplify the delivery of information.",,
+,,Capaian Pembelajaran Mata Kuliah (CPMK),,,
+,,Course Learning Outcomes (CLO),,,
+,CPMK-1,,"Mahasiswa mampu memahami dan menjelaskan kinerja sensor IoT.
+Students are able to understand and explain the performance of IoT sensors.",,
+,CPMK-2,,"Mahasiswa mampu merakit Sensor IoT.
+Students are able to assemble IoT sensors.",,
+,CPMK-3,,"Mahasiswa mampu memahami dan menjelaskan kinerja Artificial Intelligence pada sensors.
+Students are able to understand and explain the performance of Artificial Intelligence on sensors.",,
+,CPMK-4,,"Mahasiswa mampu membuat prototype Smart System.
+Students are able to create Smart System prototypes.",,
+,,,"Matrik CPL – CPMK
+PLO – CLO Mapping
+CPMK CPL-3 CPL-6 CPL-7 CPL-8 Bobot
+CPMK-1 V V 25%
+CPMK-2 V V 25%
+CPMK-3 V V 25%",,

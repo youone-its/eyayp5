@@ -1,0 +1,28 @@
+,,"Assignment 3 V (10%) 10%
+Final Project V (10%) V (10%) V (10%) 30%
+Praktikum V (5%) V (10%) V (5%) 20%
+Bobot CPMK 35% 40% 25% 100%"
+"Deskripsi Singkat MK
+Course Description","Mata kuliah sistem basis data membahas tentang bagaimana cara memodelkan data dan informasi dalam bentuk entity relationship model
+dan menerapkannya ke dalam basis data. Mahasiswa juga akan belajar tentang pengelolaan data pada basis data seperti melakukan
+pengambilan data, pengubahan data, dan penambahan data. Mahasiswa akan belajar penerapan basis data dalam studi kasus di dunia
+nyata yang dilakukan di dalam kelas maupun laboratorium secara individu dan berkelmpok.
+The database systems course discusses how to model data and information as entity relationship models and apply them to databases.
+Students will also learn about managing database data, such as retrieving, changing, and adding data. Students will learn the implementation
+of database system from real world case both in the classroom and laboratory, individually and in groups.",
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Materi Pembelajaran:
+1. Pengenalan sistem basis data
+2. Pengenalan Entity Relationship Diagram (ERD)
+3. Konversi dari business rules ke dalam ERD
+4. Normalisasi tabel basis data
+5. Pembuatan database pada MySQL
+6. Structured Query Language query
+Course Materials:
+1. Introduction to database systems
+2. Introduction to Entity Relationship Diagram (ERD)
+3. Conversion from business rules to ERD
+4. Database normalization
+5. Database implementation on MySQL
+6. Structured Query Language query",

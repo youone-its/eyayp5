@@ -1,0 +1,140 @@
+{
+  "description": "RAG Extraction Pipeline Output",
+  "documents": [
+    {
+      "name": "Kurikulum",
+      "base_path": "extracted/Kurikulum",
+      "files": {
+        "text": "extracted/Kurikulum/text.txt",
+        "images_metadata": "extracted/Kurikulum/images_metadata.json",
+        "tables_metadata": "extracted/Kurikulum/tables_metadata.json",
+        "images_folder": "extracted/Kurikulum/images",
+        "tables_folder": "extracted/Kurikulum/tables"
+      },
+      "stats": {
+        "images": 35,
+        "tables": 1906
+      }
+    },
+    {
+      "name": "Data_Dosen",
+      "base_path": "extracted/Data_Dosen",
+      "files": {
+        "text": "extracted/Data_Dosen/text.txt",
+        "images_metadata": "extracted/Data_Dosen/images_metadata.json",
+        "tables_metadata": "extracted/Data_Dosen/tables_metadata.json",
+        "images_folder": "extracted/Data_Dosen/images",
+        "tables_folder": "extracted/Data_Dosen/tables"
+      },
+      "stats": {
+        "images": 16,
+        "tables": 1
+      }
+    },
+    {
+      "name": "Jadwal_Perkuliahan_1",
+      "base_path": "extracted/Jadwal_Perkuliahan_1",
+      "files": {
+        "text": "extracted/Jadwal_Perkuliahan_1/text.txt",
+        "images_metadata": "extracted/Jadwal_Perkuliahan_1/images_metadata.json",
+        "tables_metadata": "extracted/Jadwal_Perkuliahan_1/tables_metadata.json",
+        "images_folder": "extracted/Jadwal_Perkuliahan_1/images",
+        "tables_folder": "extracted/Jadwal_Perkuliahan_1/tables"
+      },
+      "stats": {
+        "images": 2,
+        "tables": 2
+      }
+    },
+    {
+      "name": "Jadwal_Perkuliahan_2",
+      "base_path": "extracted/Jadwal_Perkuliahan_2",
+      "files": {
+        "text": "extracted/Jadwal_Perkuliahan_2/text.txt",
+        "images_metadata": "extracted/Jadwal_Perkuliahan_2/images_metadata.json",
+        "tables_metadata": "extracted/Jadwal_Perkuliahan_2/tables_metadata.json",
+        "images_folder": "extracted/Jadwal_Perkuliahan_2/images",
+        "tables_folder": "extracted/Jadwal_Perkuliahan_2/tables"
+      },
+      "stats": {
+        "images": 2,
+        "tables": 2
+      }
+    },
+    {
+      "name": "Kalender-Akademik-ITS-Thn-Akademik-2025-2026",
+      "base_path": "extracted/Kalender-Akademik-ITS-Thn-Akademik-2025-2026",
+      "files": {
+        "text": "extracted/Kalender-Akademik-ITS-Thn-Akademik-2025-2026/text.txt",
+        "images_metadata": "extracted/Kalender-Akademik-ITS-Thn-Akademik-2025-2026/images_metadata.json",
+        "tables_metadata": "extracted/Kalender-Akademik-ITS-Thn-Akademik-2025-2026/tables_metadata.json",
+        "images_folder": "extracted/Kalender-Akademik-ITS-Thn-Akademik-2025-2026/images",
+        "tables_folder": "extracted/Kalender-Akademik-ITS-Thn-Akademik-2025-2026/tables"
+      },
+      "stats": {
+        "images": 7,
+        "tables": 6
+      }
+    },
+    {
+      "name": "Nilai_snbt_2025",
+      "base_path": "extracted/Nilai_snbt_2025",
+      "files": {
+        "text": "extracted/Nilai_snbt_2025/text.txt",
+        "images_metadata": "extracted/Nilai_snbt_2025/images_metadata.json",
+        "tables_metadata": "extracted/Nilai_snbt_2025/tables_metadata.json",
+        "images_folder": "extracted/Nilai_snbt_2025/images",
+        "tables_folder": "extracted/Nilai_snbt_2025/tables"
+      },
+      "stats": {
+        "images": 2,
+        "tables": 5
+      }
+    },
+    {
+      "name": "Peraturan_Akademik",
+      "base_path": "extracted/Peraturan_Akademik",
+      "files": {
+        "text": "extracted/Peraturan_Akademik/text.txt",
+        "images_metadata": "extracted/Peraturan_Akademik/images_metadata.json",
+        "tables_metadata": "extracted/Peraturan_Akademik/tables_metadata.json",
+        "images_folder": "extracted/Peraturan_Akademik/images",
+        "tables_folder": "extracted/Peraturan_Akademik/tables"
+      },
+      "stats": {
+        "images": 56,
+        "tables": 4
+      }
+    },
+    {
+      "name": "Visi_Misi_Departemen",
+      "base_path": "extracted/Visi_Misi_Departemen",
+      "files": {
+        "text": "extracted/Visi_Misi_Departemen/text.txt",
+        "images_metadata": "extracted/Visi_Misi_Departemen/images_metadata.json",
+        "tables_metadata": "extracted/Visi_Misi_Departemen/tables_metadata.json",
+        "images_folder": "extracted/Visi_Misi_Departemen/images",
+        "tables_folder": "extracted/Visi_Misi_Departemen/tables"
+      },
+      "stats": {
+        "images": 1,
+        "tables": 0
+      }
+    },
+    {
+      "name": "Sosialisasi_Magang_dan_Prestasi_DTI",
+      "base_path": "extracted/Sosialisasi_Magang_dan_Prestasi_DTI",
+      "files": {
+        "text": "extracted/Sosialisasi_Magang_dan_Prestasi_DTI/text.txt",
+        "images_metadata": "extracted/Sosialisasi_Magang_dan_Prestasi_DTI/images_metadata.json",
+        "tables_metadata": "extracted/Sosialisasi_Magang_dan_Prestasi_DTI/tables_metadata.json",
+        "images_folder": "extracted/Sosialisasi_Magang_dan_Prestasi_DTI/images",
+        "tables_folder": "extracted/Sosialisasi_Magang_dan_Prestasi_DTI/tables"
+      },
+      "stats": {
+        "images": 27,
+        "tables": 92
+      }
+    }
+  ]
+}

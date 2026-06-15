@@ -1,0 +1,27 @@
+,CPL-6,,"Mampu merancang, mengintegrasikan, dan mengelola platform atau komponen perangkat keras maupun perangkat lunak
+menggunakan pemrograman integratif dan big data untuk mendukung aplikasi dan basis data berbasis jaringan.
+Capable of designing, integrating, and managing hardware and software platforms or components using integrative
+programming and big data to support network-based applications and databases.",,
+,CPL-8,,"Mampu merancang, membangun dan mengelola sistem cerdas dan peralatan elektronik berbasis sensor yang terkoneksi
+dengan internet untuk mempercepat, dan mempermudah penyampaian informasi.
+Capable of designing, building, and managing intelligent systems and sensor-based electronic equipment connected to the
+internet to speed up and simplify the delivery of information.",,
+,,Capaian Pembelajaran Mata Kuliah (CPMK),,,
+,,Course Learning Outcomes (CLO),,,
+,CPMK-1,,"Mahasiswa mampu menjelaskan dan mengimplementasikan berbagai macam struktur data.
+Students are able to explain and implement various kinds of data structures.",,
+,CPMK-2,,"Mahasiswa mampu menjelaskan dan mengimplementasikan paradigma pemrograman berorientasi objek.
+Students are able to explain and implement the concepts of object-oriented programming.",,
+,CPMK-3,,"Mahasiswa mampu menganalisis dan memilih struktur data yang tepat untuk menyelesaikan permasalahan yang diberikan.
+Students are able to analyze and choose the right data structure to solve the given problems.",,
+,CPMK-4,,"Mahasiswa mampu merancang dan membangun sebuah program menggunakan paradigma pemrograman berorientasi
+objek dan struktur data yang tepat untuk menyelesaikan permasalahan yang diberikan.
+Students are able to design and construct a program using an object-oriented programming paradigm and appropriate data
+structures to solve the given problem.",,
+,,,"Matrik CPL – CPMK
+PLO – CLO Mapping
+CPMK CPL-3 CPL-6 CPL-8 Bobot
+CPMK-1 V V 25%
+CPMK-2 V V 25%
+CPMK-3 V V 25%
+CPMK-4 V V V 25%",,

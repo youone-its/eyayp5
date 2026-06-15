@@ -1,0 +1,24 @@
+,CPL-7,,"Mampu merancang, membangun, mengelola aplikasi berbasis komputer menggunakan layanan awan untuk memenuhi
+kebutuhan organisasi.
+Capable of designing, building, and managing computer-based applications using cloud services to meet organizational needs.",,
+,,Capaian Pembelajaran Mata Kuliah (CPMK),,,
+,,Course Learning Outcomes (CLO),,,
+,CPMK-1,,"Mahasiswa mampu memodelkan data dan informasi dalam bentuk Entity Relationship Diagram baik secara individual
+maupun kerja sama tim.
+Students are able to model data and information in the form of Entity Relationship Diagrams both individually and in
+teamwork.",,
+,CPMK-2,,"Mahasiswa mampu mengubah Entity Relationship Diagram ke dalam bentuk tabel dan melakukan normalisasi pada tabel.
+Students are able to change the Entity Relationship Diagram into table form and normalize the table.",,
+,CPMK-3,,"Mahasiswa mampu menjelaskan dan menerapkan konsep DDL dan DML pada database relasional.
+Students are able to explain and apply DDL and DML concepts to relational databases.",,
+,,,"Matrik CPL – CPMK
+PLO – CLO Mapping
+CPMK CPL-6 CPL-7 Bobot
+CPMK-1 V 35%
+CPMK-2 V 40%
+CPMK-3 V V 25%
+Bobot CPL 75% 25% 100%
+Rencana Evaluasi CPMK-1 CPMK-2 CPMK-3 Bobot
+Assignment 1 V (10%) 10%
+Assignment 2 V (10%) 10%
+ETS V (10%) V (10%) 20%",,

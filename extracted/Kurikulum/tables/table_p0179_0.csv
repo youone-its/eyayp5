@@ -1,0 +1,31 @@
+"Deskripsi Singkat MK
+Course Description","Sistem operasi adalah perangkat lunak yang menjadi penghubung utama antara perangkat keras komputer dengan pengguna, yang
+berfungsi sebagai perantara antara perangkat keras dan perangkat lunak aplikasi. Mata kuliah ini mempelajari : 1. Pengertian dan sejarah
+sistem operasi 2.Bagaimana mengelola sumber daya komputer (memory, prosesor dan input/output) 3. Metode-metode yang digunakan
+untuk meningkatkan kinerja sumber daya komputer
+Operating system is a software that serves as the primary link between a computer's hardware and the user, acting as an intermediary
+between hardware and application software. This course covers: 1. Understanding and history of operating systems 2. Managing computer
+resources (memory, processor, and input/output) 3. Methods used to enhance the performance of computer resources."
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Materi Pembelajaran:
+1. Pengertian dasar dan sejarah sistem operasi
+2. Manajemen sumber daya komputer pada sistem operasi
+3. Manajemen proses, termasuk penjadwalan, deadlock, dan multitasking
+4. Deadlock
+5. Manajemen input/output, seperti buffering, spooling, dan perangkat I/O
+6. Manajemen memori, termasuk konsep, alokasi, paging, dan segmentasi
+7. Virtual memory
+8. Sistem berkas
+9. Keamanan dan proteksi
+10. Jaringan dan sistem terdistribusi
+Course Materials:
+1. Basic understanding and history of operating systems
+2. Computer resource management in the operating system
+3. Process management, including scheduling, deadlocks, and multitasking
+4. Deadlocks
+5. Input/output management, such as buffering, spooling, and I/O devices
+6. Memory management, including concepts, allocation, paging, and segmentation
+7. Virtual memory
+8. File system
+9. Security and protection"

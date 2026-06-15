@@ -1,0 +1,32 @@
+"Deskripsi Singkat MK
+Course Description","Komputasi awan adalah tren terbaru yang menyediakan platform komputasi yang andal untuk tugas besar dan komputasi intensif. Tujuan
+utamanya adalah untuk memenuhi kebutuhan pengguna dengan layanan berkualitas tinggi dengan waktu komputasi paling sedikit dan
+keandalan yang tinggi. Semakin banyak layanan yang bermigrasi ke komputasi awan, beban kerja akan meningkat dan menghasilkan
+berbagai kesalahan, kegagalan, dan penurunan keandalan. Komputasi cloud perlu menggunakan penjadwalan cerdas dan algoritma
+prediktif untuk menyediakan sumber daya cloud secara efisien guna mengelola kinerja sistem dan merencanakan permintaan di masa
+mendatang. Algoritma cerdas ini membantu sistem untuk memprediksi dan menemukan sumber daya yang sesuai secara real-time
+dengan kompleksitas komputasi paling sedikit menyesuaikan kinerja sistem dalam kondisi underloaded dan overload. Kuliah ini akan
+membekali peserta untuk dapat memahami optimasi dalam cloud computing. Untuk itu, mata kuliah ini berfokus pada metrik optimasi
+dan batasan optimasi, penggunaan simulator untuk mengimplementasikan algoritma optimasi, dan memahami jenis-jenis algoritma
+optimasi penjadwalan tugas di cloud computing. Di akhir kursus, peserta diharapkan dapat menggunakan simulator untuk
+mengoptimalkan penjadwalan tugas sesuai dengan target optimalisasi dan dalam batas yang ditentukan.
+Cloud computing is the latest trend that provides a reliable computing platform for large and computationally intensive tasks. The main goal
+is to meet users' needs with high-quality services with the least computation time and high reliability. As more services migrate to cloud
+computing, the workload will increase and result in various errors, failures, and decreased reliability. Cloud computing must use intelligent
+scheduling and predictive algorithms to efficiently provision cloud resources to manage system performance and plan future requests. This
+intelligent algorithm helps the system to predict and find suitable resources in real-time with the least computational complexity considering
+system performance underloaded and overload conditions. This lecture will equip participants to be able to understand optimization in cloud
+computing. For this reason, this course focuses on optimization metrics and optimization limitations, the use of simulators for implementing
+optimization algorithms, and understanding the types of task scheduling optimization algorithms in cloud computing. At the end of the
+course, participants are expected to be able to use the simulator to optimize task scheduling according to the optimization target and within
+the specified limits."
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Materi Pembelajaran:
+1. Metrik optimasi dan batasan untuk penjadwalan tugas komputasi awan
+2. Simulasi algoritma optimasi pada komputasi awan menggunakan Simulator CloudSIM
+3. Optimasi penjadwalan tugas pada komputasi awan dengan menggunakan metode heuristik, metaheuristik, dan hibrid
+Course Materials:
+1. Optimization metrics and limitations for cloud computing task scheduling
+2. Simulation of optimization algorithms on cloud computing using the CloudSIM Simulator
+3. Optimization of task scheduling in cloud computing using heuristic, metaheuristic, and hybrid methods"

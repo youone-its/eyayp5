@@ -1,0 +1,11 @@
+[
+  {
+    "file": "img_p0008_01_ocr.csv",
+    "page": 8,
+    "table_index_on_page": 0,
+    "rows": 3,
+    "columns": 2,
+    "source_image": "img_p0008_01.png",
+    "method": "ocr_table_image"
+  }
+]

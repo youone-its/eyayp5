@@ -1,0 +1,56 @@
+[
+  {
+    "file": "img_p0002_00_ocr.csv",
+    "page": 2,
+    "table_index_on_page": 0,
+    "rows": 7,
+    "columns": 4,
+    "source_image": "img_p0002_00.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0003_00_ocr.csv",
+    "page": 3,
+    "table_index_on_page": 1,
+    "rows": 15,
+    "columns": 6,
+    "source_image": "img_p0003_00.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0004_00_ocr.csv",
+    "page": 4,
+    "table_index_on_page": 2,
+    "rows": 25,
+    "columns": 6,
+    "source_image": "img_p0004_00.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0005_00_ocr.csv",
+    "page": 5,
+    "table_index_on_page": 3,
+    "rows": 35,
+    "columns": 3,
+    "source_image": "img_p0005_00.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0006_00_ocr.csv",
+    "page": 6,
+    "table_index_on_page": 4,
+    "rows": 29,
+    "columns": 6,
+    "source_image": "img_p0006_00.png",
+    "method": "ocr_table_image"
+  },
+  {
+    "file": "img_p0007_00_ocr.csv",
+    "page": 7,
+    "table_index_on_page": 5,
+    "rows": 6,
+    "columns": 3,
+    "source_image": "img_p0007_00.png",
+    "method": "ocr_table_image"
+  }
+]

@@ -1,0 +1,32 @@
+,,"Quiz 1
+Tugas Berbasis Studi Kasus
+V (15%) V (10%) 25%
+Case Based Assignment
+Project Berkelompok
+V (10%) V (15%) 25%
+Team Based Project
+Final Project
+V (25%) 25%
+Final Project
+Tugas
+V (10%) 10%
+Assignment
+Bobot CPMK 25% 25% 25% 25% 100%"
+"Deskripsi Singkat MK
+Course Description","Dalam perkembangan teknologi komputasi awan, suatu perusahaan berlomba lomba untuk melakukan ekspansi untuk menyediakan
+sistem layanan digital. Dengan berkembangnya pengguna dari suatu layanan, maka kebutuhan akan infrastruktur dan juga akan
+meningkat. Oleh karena itu dibutuhkan suatu sistem yang mampu menyesuaikan kebutuhan pengguna (scalable) dan dapat diandalkan
+(reliable).
+In the development of cloud computing technology, companies are competing to expand to provide digital service systems. As users of a service
+grow, the need for infrastructure will also increase. Therefore, we need a system that is able to adapt to user needs (scalable) and is reliable.",
+"Bahan Kajian: Materi
+Pembelajaran
+Course Materials","Materi Pembelajaran:
+1. Pengenalan tentang Skalabilitas dan Reliabilitas sistem
+2. Prinsip Site Reliability Engineering
+3. Service Level Objectives
+4. Manajemen risiko
+5. Vertical and horizontal scaling
+6. Load balancing
+7. Containerization
+8. Otomasi",

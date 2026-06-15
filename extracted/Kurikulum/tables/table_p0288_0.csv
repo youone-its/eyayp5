@@ -1,0 +1,21 @@
+,,Capaian Pembelajaran Mata Kuliah (CPMK),,
+,,Course Learning Outcomes (CLO),,
+,CPMK-1,,"Mahasiswa mampu menjelaskan operasi dan manajemen keamanan.
+Students are able to explain security operations and management.",
+,CPMK-2,,"Mahasiswa mampu menjelaskan ancaman cyber, IOC, dan metodologi serangan.
+Students are able to explain cyber threats, IOC, and attack methodology.",
+,CPMK-3,,"Mahasiswa mampu menjelaskan insiden, peristiwa, dan pencatatan.
+Students are able to explain incidents, events and recording.",
+,CPMK-4,,"Mahasiswa mampu menjelaskan deteksi insiden dengan Security Information and Event Management (SIEM).
+Students are able to explain incident detection with Security Information and Event Management (SIEM).",
+,CPMK-5,,"Mahasiswa mampu menjelaskan deteksi insiden yang disempurnakan dengan intelijen ancaman.
+Students are able to explain enhanced incident detection with threat intelligence.",
+,,,"Matrik CPL – CPMK
+PLO – CLO Mapping
+CPMK CPL-4 Bobot
+CPMK-1 V 20%
+CPMK-2 V 20%
+CPMK-3 V 20%
+CPMK-4 V 20%
+CPMK-5 V 20%
+Bobot CPL 100% 100%",

@@ -5,18 +5,18 @@ import time
 import base64
 from pathlib import Path
 
-from openai import OpenAI
+from google import genai
+from google.genai import types
 
 # ── Config ────────────────────────────────────────────────────────────────────
-INPUT_ROOT  = Path("./extracted/Jadwal_Perkuliahan_2/")
-OUTPUT_ROOT = Path("./extracted/Jadwal_Perkuliahan_2/tables")
+INPUT_ROOT  = Path("./extracted/Kalender-Akademik-ITS-Thn-Akademik-2025-2026/")
+OUTPUT_ROOT = Path("./extracted/Kalender-Akademik-ITS-Thn-Akademik-2025-2026/tables")
 
 SUPPORTED_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".bmp", ".gif"}
 
-OPENCODE_BASE_URL = "https://opencode.ai/zen/v1"
-OPENCODE_MODEL    = "deepseek-v4-flash"
-RETRY_LIMIT       = 3
-RETRY_DELAY       = 5   # detik
+GEMINI_MODEL  = "gemini-3.5-flash"
+RETRY_LIMIT   = 3
+RETRY_DELAY   = 5   # detik
 
 EXTRACTION_PROMPT = """
 Kamu adalah ekstraktor data jadwal kuliah. Analisis gambar tabel jadwal ini dengan sangat teliti.
@@ -65,21 +65,12 @@ Output HANYA JSON valid. Tanpa markdown, tanpa penjelasan, tanpa komentar.
 
 # ── Client ────────────────────────────────────────────────────────────────────
 
-def get_client() -> OpenAI:
-    api_key = os.environ.get("OPENCODE_API_KEY")
-    if not api_key:
-        raise EnvironmentError(
-            "OPENCODE_API_KEY tidak ditemukan.\n"
-            "Set dulu: export OPENCODE_API_KEY='hehe rahasia'"
-        )
-    return OpenAI(
-        api_key=api_key,
-        base_url=OPENCODE_BASE_URL,
-    )
+def get_client() -> genai.Client:
+    return genai.Client(api_key="AQ.Ab8RN6J38ilZD24xR8oZNneWX2jpHYyaMpkYzYdRxdo3_AbA4g")
 
 
-def img_to_base64(img_path: Path) -> tuple[str, str]:
-    """Return (base64_string, mime_type)."""
+def load_image_bytes(img_path: Path) -> tuple[bytes, str]:
+    """Return (raw_bytes, mime_type)."""
     ext_to_mime = {
         ".png":  "image/png",
         ".jpg":  "image/jpeg",
@@ -89,8 +80,7 @@ def img_to_base64(img_path: Path) -> tuple[str, str]:
         ".bmp":  "image/bmp",
     }
     mime = ext_to_mime.get(img_path.suffix.lower(), "image/png")
-    b64  = base64.standard_b64encode(img_path.read_bytes()).decode("utf-8")
-    return b64, mime
+    return img_path.read_bytes(), mime
 
 
 def parse_raw_json(raw: str) -> dict:
@@ -98,7 +88,6 @@ def parse_raw_json(raw: str) -> dict:
     text = raw.strip()
     if text.startswith("```"):
         lines = text.splitlines()
-        # buang baris pertama (```json atau ```) dan terakhir (```)
         inner = lines[1:] if lines[0].startswith("```") else lines
         if inner and inner[-1].strip() == "```":
             inner = inner[:-1]
@@ -108,9 +97,9 @@ def parse_raw_json(raw: str) -> dict:
 
 # ── Extractor ─────────────────────────────────────────────────────────────────
 
-def extract_from_image(client: OpenAI, img_path: Path) -> dict:
-    """Kirim gambar ke OpenCode vision API, terima JSON jadwal terstruktur."""
-    b64, mime = img_to_base64(img_path)
+def extract_from_image(client: genai.Client, img_path: Path) -> dict:
+    """Kirim gambar ke Gemini vision API, terima JSON jadwal terstruktur."""
+    img_bytes, mime = load_image_bytes(img_path)
 
     prompt = EXTRACTION_PROMPT.replace(
         '"<nama file gambar>"', f'"{img_path.name}"'
@@ -118,31 +107,15 @@ def extract_from_image(client: OpenAI, img_path: Path) -> dict:
 
     for attempt in range(1, RETRY_LIMIT + 1):
         try:
-            response = client.chat.completions.create(
-                model=OPENCODE_MODEL,
-                max_tokens=8192,
-                temperature=0,
-                messages=[
-                    {
-                        "role": "user",
-                        "content": [
-                            {
-                                "type": "image_url",
-                                "image_url": {
-                                    "url": f"data:{mime};base64,{b64}",
-                                    "detail": "high",
-                                },
-                            },
-                            {
-                                "type": "text",
-                                "text": prompt,
-                            },
-                        ],
-                    }
+            response = client.models.generate_content(
+                model=GEMINI_MODEL,
+                contents=[
+                    types.Part.from_bytes(data=img_bytes, mime_type=mime),
+                    prompt,
                 ],
             )
 
-            raw = response.choices[0].message.content or ""
+            raw = response.text or ""
             result = parse_raw_json(raw)
 
             # Pastikan ada key "jadwal"
@@ -179,20 +152,13 @@ def extract_from_image(client: OpenAI, img_path: Path) -> dict:
 # ── File Discovery ────────────────────────────────────────────────────────────
 
 def find_images(input_root: Path) -> dict[str, list[Path]]:
-    """
-    Dua mode:
-    - Jika input_root langsung berisi gambar → treat sebagai satu "group" tanpa subfolder
-    - Jika input_root berisi subfolder → scan tiap subfolder
-    """
-    # Cek apakah ada gambar langsung di root
     direct = sorted([
         f for f in input_root.iterdir()
         if f.is_file() and f.suffix.lower() in SUPPORTED_EXTS
     ])
     if direct:
-        return {"." : direct}
+        return {".": direct}
 
-    # Scan subfolder
     folders: dict[str, list[Path]] = {}
     for entry in sorted(input_root.iterdir()):
         if not entry.is_dir():
@@ -212,10 +178,10 @@ def find_images(input_root: Path) -> dict[str, list[Path]]:
 
 def run(input_root: Path, output_root: Path):
     print(f"\n{'='*60}")
-    print(f"  Schedule Extractor — OpenCode Vision")
+    print(f"  Schedule Extractor — Gemini Vision")
     print(f"  Input : {input_root.resolve()}")
     print(f"  Output: {output_root.resolve()}")
-    print(f"  Model : {OPENCODE_MODEL}")
+    print(f"  Model : {GEMINI_MODEL}")
     print(f"{'='*60}\n")
 
     if not input_root.exists():
@@ -232,7 +198,6 @@ def run(input_root: Path, output_root: Path):
     total_done = total_ok = total_err = 0
 
     for folder_name, images in folders.items():
-        # Kalau "." berarti gambar ada langsung di root, output langsung ke output_root
         out_folder = output_root if folder_name == "." else output_root / folder_name
         out_folder.mkdir(parents=True, exist_ok=True)
 
@@ -281,19 +246,16 @@ def run(input_root: Path, output_root: Path):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
-        description="Ekstraksi jadwal kuliah dari gambar via OpenCode Vision API"
+        description="Ekstraksi jadwal kuliah dari gambar via Gemini Vision API"
     )
     parser.add_argument("--input",  "-i", type=Path, default=INPUT_ROOT,
                         help=f"Folder input (default: {INPUT_ROOT})")
     parser.add_argument("--output", "-o", type=Path, default=OUTPUT_ROOT,
                         help=f"Folder output JSON (default: {OUTPUT_ROOT})")
-    parser.add_argument("--model",  "-m", type=str,  default=OPENCODE_MODEL,
-                        help=f"Model ID (default: {OPENCODE_MODEL})")
-    parser.add_argument("--base-url", type=str, default=OPENCODE_BASE_URL,
-                        help=f"API base URL (default: {OPENCODE_BASE_URL})")
+    parser.add_argument("--model",  "-m", type=str,  default=GEMINI_MODEL,
+                        help=f"Model ID (default: {GEMINI_MODEL})")
 
     args = parser.parse_args()
-    OPENCODE_MODEL    = args.model
-    OPENCODE_BASE_URL = args.base_url
+    GEMINI_MODEL = args.model
 
     run(args.input, args.output)

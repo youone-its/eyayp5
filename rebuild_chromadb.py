@@ -74,9 +74,65 @@ def load_extracted(extracted_dir):
                             "content": csv_content[:2000]
                         })
 
+        json_search_paths = [
+            base_path / "tables" / "images",
+            base_path,
+        ]
+        loaded_jsons = {}
+        for search_dir in json_search_paths:
+            if search_dir.exists():
+                for jf in sorted(search_dir.glob("*.json")):
+                    if jf.name in ("manifest.json", "images_metadata.json", "tables_metadata.json"):
+                        continue
+                    if jf.name in loaded_jsons:
+                        continue
+                    with open(jf, "r", encoding="utf-8") as f:
+                        data = json.load(f)
+                    jadwal_list = data.get("jadwal", [])
+                    if not jadwal_list:
+                        continue
+                    loaded_jsons[jf.name] = (jf, data)
+        for jf_name, (jf, data) in loaded_jsons.items():
+            jadwal_list = data.get("jadwal", [])
+            src_img = data.get("source_file", jf.stem)
+            page_num = ""
+            tbl_idx = ""
+            for tbl in (json.load(open(tables_path, "r", encoding="utf-8")) if tables_path.exists() else []):
+                if tbl.get("source_image") == src_img:
+                    page_num = str(tbl.get("page", ""))
+                    tbl_idx = str(tbl.get("table_index_on_page", ""))
+                    break
+            lines = []
+            for j in jadwal_list:
+                hari = j.get("hari", "")
+                sesi = f"{j.get('sesi_mulai','')}-{j.get('sesi_selesai','')}"
+                ruang = j.get("ruangan", "")
+                mk = j.get("matakuliah", "")
+                sks = j.get("sks", "")
+                smt = j.get("semester", "")
+                dosen = ", ".join(j.get("dosen", []))
+                tipe = j.get("tipe", "")
+                catatan = j.get("catatan", "")
+                line = f"[{tipe.upper()}] {hari} {sesi} | {ruang} | {mk}"
+                if sks: line += f" | {sks} SKS"
+                if smt: line += f" | Smt {smt}"
+                if dosen: line += f" | Dosen: {dosen}"
+                if catatan: line += f" | Catatan: {catatan}"
+                lines.append(line)
+            if lines:
+                content = f"Jadwal terstruktur ({src_img}):\n" + "\n".join(lines)
+                all_records.append({
+                    "source_file": name, "type": "table_structured",
+                    "page": page_num,
+                    "image_index": tbl_idx,
+                    "image_path": src_img,
+                    "content": content[:4000]
+                })
+
         text_count = sum(1 for r in all_records if r["source_file"] == name and r["type"] == "text")
         img_count = sum(1 for r in all_records if r["source_file"] == name and r["type"] == "image_ocr")
-        print(f"  \u2713 {name}: {text_count} halaman, {img_count} gambar")
+        tbl_count = sum(1 for r in all_records if r["source_file"] == name and r["type"] == "table_structured")
+        print(f"  \u2713 {name}: {text_count} halaman, {img_count} gambar, {tbl_count} tabel terstruktur")
 
     return all_records
 
@@ -92,14 +148,16 @@ print(f"\nTotal record: {len(raw_records)}")
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 CHUNK_SIZE_SMALL = 500
-CHUNK_SIZE_LARGE = 1000
-CHUNK_OVERLAP = 150
+CHUNK_SIZE_LARGE = 1500
+CHUNK_OVERLAP = 300
 
 LARGE_CHUNK_DOCUMENTS = [
     'Kurikulum',
-    'Peraturan Akademik',
-    'Sosialisasi Magang dan Prestasi DTI',
-    'Jadwal Perkuliahan',
+    'Peraturan_Akademik',
+    'Sosialisasi_Magang',
+    'Jadwal_Perkuliahan',
+    'Kalender-Akademik',
+    'Nilai_snbt',
 ]
 
 text_splitter_small = RecursiveCharacterTextSplitter(
@@ -130,7 +188,7 @@ def chunk_documents(records, splitter_small, splitter_large, large_docs):
         splitter = splitter_large if any(d in source_file for d in large_docs) else splitter_small
         chunk_size = splitter.chunk_size if hasattr(splitter, 'chunk_size') else 1000
         text_records = [r for r in source_records if r['type'] == 'text']
-        ocr_records = [r for r in source_records if 'image_ocr' in r['type']]
+        ocr_records = [r for r in source_records if r['type'] in ('image_ocr', 'table_structured')]
 
         text_records_sorted = sorted(text_records, key=lambda x: int(x.get('page', 0) or 0))
         combined_text = ""
@@ -171,7 +229,7 @@ def chunk_documents(records, splitter_small, splitter_large, large_docs):
                     'metadata': {
                         'source_file': source_file,
                         'page': str(r.get('page', '')),
-                        'content_type': 'image_ocr',
+                        'content_type': r['type'],
                         'chunk_index': idx,
                         'image_path': r.get('image_path', '')
                     }
@@ -263,7 +321,41 @@ print(f"\n\n Indexing selesai!")
 print(f"  Total chunks  : {collection.count()}")
 print(f"  Waktu indexing: {total_time:.2f} detik")
 
-# ─── 5. VERIFIKASI ──────────────────────────────────────────────────────────
+# ─── 5. BUILD BM25 INDEX ─────────────────────────────────────────────────────
+
+import pickle
+from rank_bm25 import BM25Okapi
+
+BM25_INDEX_PATH = os.path.join(BASE_DIR, 'banaspati_bm25_index.pkl')
+
+all_docs_texts = [c['text'] for c in all_chunks]
+all_docs_ids = [f"chunk_{i}" for i in range(len(all_chunks))]
+all_docs_metadatas = [c['metadata'] for c in all_chunks]
+
+def tokenize_bm25(text):
+    text = text.lower()
+    text = re.sub(r'[^\w\s]', ' ', text)
+    return text.split()
+
+print("\n" + "=" * 60)
+print(" STEP 5: BUILDING BM25 INDEX")
+print("=" * 60)
+
+tokenized_corpus = [tokenize_bm25(doc) for doc in all_docs_texts]
+bm25_index = BM25Okapi(tokenized_corpus)
+
+with open(BM25_INDEX_PATH, 'wb') as f:
+    pickle.dump({
+        'bm25_index': bm25_index,
+        'all_docs_texts': all_docs_texts,
+        'all_docs_ids': all_docs_ids,
+        'all_docs_metadatas': all_docs_metadatas,
+    }, f)
+
+print(f" BM25 index built: {len(tokenized_corpus)} documents")
+print(f" Saved to: {BM25_INDEX_PATH}")
+
+# ─── 6. VERIFIKASI ──────────────────────────────────────────────────────────
 
 print("\n" + "=" * 60)
 print(" VERIFIKASI: Query jadwal senin")

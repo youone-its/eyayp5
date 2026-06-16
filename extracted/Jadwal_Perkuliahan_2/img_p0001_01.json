@@ -1,0 +1,428 @@
+{
+  "source_file": "img_p0001_01.png",
+  "jadwal": [
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "TW2-702",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Arsitektur Enterprise B",
+      "sks": 3,
+      "semester": 2,
+      "dosen": [
+        "KG"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "TW2-702",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Arsitektur Enterprise A",
+      "sks": 3,
+      "semester": 2,
+      "dosen": [
+        "KG"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "13.00",
+      "sesi_selesai": "15.30",
+      "ruangan": "TW2-702",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Struktur Data dan Pemrograman Berorientasi Objek C",
+      "sks": 2,
+      "semester": 2,
+      "dosen": [
+        "AT"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "TW2-703",
+      "kapasitas_bangku": 56,
+      "matakuliah": "Integrasi Sistem C",
+      "sks": 3,
+      "semester": 4,
+      "dosen": [
+        "RR",
+        "GS"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "TW2-703",
+      "kapasitas_bangku": 56,
+      "matakuliah": "Integrasi Sistem B",
+      "sks": 3,
+      "semester": 4,
+      "dosen": [
+        "RR",
+        "GS"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "13.00",
+      "sesi_selesai": "15.30",
+      "ruangan": "TW2-703",
+      "kapasitas_bangku": 56,
+      "matakuliah": "Kecerdasan Artifisial dan Machine Learning B",
+      "sks": 4,
+      "semester": 4,
+      "dosen": [
+        "RW",
+        "IZ"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "TW2-704",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Interaksi Manusia dan Komputer A",
+      "sks": 3,
+      "semester": null,
+      "dosen": [
+        "IZ"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "TW2-704",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Teknologi Komputasi Awan A",
+      "sks": 3,
+      "semester": 4,
+      "dosen": [
+        "HC",
+        "FD"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "13.00",
+      "sesi_selesai": "15.30",
+      "ruangan": "TW2-704",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Big Data dan Data Lakehouse C",
+      "sks": 3,
+      "semester": 4,
+      "dosen": [
+        "FD"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "TW2-705",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Penulisan Ilmiah A",
+      "sks": 2,
+      "semester": 6,
+      "dosen": [
+        "RW"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "TW2-705",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Struktur Data dan Pemrograman Berorientasi Objek B",
+      "sks": 2,
+      "semester": 2,
+      "dosen": [
+        "HF"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "13.00",
+      "sesi_selesai": "15.30",
+      "ruangan": "TW2-705",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Struktur Data dan Pemrograman Berorientasi Objek A",
+      "sks": 2,
+      "semester": 2,
+      "dosen": [
+        "HF"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "Lab 902",
+      "kapasitas_bangku": null,
+      "matakuliah": "Penulisan Ilmiah B",
+      "sks": 2,
+      "semester": 6,
+      "dosen": [
+        "HC"
+      ],
+      "tipe": "praktikum",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "13.00",
+      "sesi_selesai": "15.30",
+      "ruangan": "Lab 902",
+      "kapasitas_bangku": null,
+      "matakuliah": "Sistem Operasi B",
+      "sks": 1,
+      "semester": 2,
+      "dosen": [
+        "HG",
+        "MH"
+      ],
+      "tipe": "praktikum",
+      "catatan": ""
+    },
+    {
+      "hari": "SENIN",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "SKPB (Tower 1)",
+      "kapasitas_bangku": null,
+      "matakuliah": "Kalkulus 1",
+      "sks": 3,
+      "semester": null,
+      "dosen": [],
+      "tipe": "mengulang",
+      "catatan": "07.00-08.40"
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "TW2-702",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Integrasi Sistem A",
+      "sks": 3,
+      "semester": 4,
+      "dosen": [
+        "RR",
+        "GS"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "TW2-702",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Kecerdasan Artifisial dan Machine Learning A",
+      "sks": 4,
+      "semester": 4,
+      "dosen": [
+        "IZ",
+        "DS"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "TW2-703",
+      "kapasitas_bangku": 56,
+      "matakuliah": "Sistem Basis Data B",
+      "sks": 3,
+      "semester": 2,
+      "dosen": [
+        "RW",
+        "TK"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "TW2-703",
+      "kapasitas_bangku": 56,
+      "matakuliah": "Pengembangan Sistem/Aplikasi (Capstone Project) 2022 B",
+      "sks": null,
+      "semester": 6,
+      "dosen": [
+        "RR",
+        "RW"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "TW2-704",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Manajemen Insiden Keamanan Siber C",
+      "sks": 3,
+      "semester": 4,
+      "dosen": [
+        "HS",
+        "DJ"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "TW2-704",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Security Operations Center B",
+      "sks": 3,
+      "semester": 4,
+      "dosen": [
+        "HS",
+        "DJ"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "07.30",
+      "sesi_selesai": "10.00",
+      "ruangan": "TW2-705",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Big Data dan Data Lakehouse B",
+      "sks": 3,
+      "semester": 4,
+      "dosen": [
+        "FD"
+      ],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "13.00",
+      "sesi_selesai": "15.30",
+      "ruangan": "TW2-705",
+      "kapasitas_bangku": 48,
+      "matakuliah": "Kecerdasan Artifisial dan Machine Learning A",
+      "sks": 1,
+      "semester": 4,
+      "dosen": [
+        "IZ",
+        "DS"
+      ],
+      "tipe": "praktikum",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "13.00",
+      "sesi_selesai": "15.30",
+      "ruangan": "Lab 902",
+      "kapasitas_bangku": null,
+      "matakuliah": "Kecerdasan Artifisial dan Machine Learning B",
+      "sks": 1,
+      "semester": 4,
+      "dosen": [
+        "RW",
+        "IZ"
+      ],
+      "tipe": "praktikum",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "SKPB (Tower 1)",
+      "kapasitas_bangku": null,
+      "matakuliah": "Kalkulus 2",
+      "sks": 3,
+      "semester": 2,
+      "dosen": [],
+      "tipe": "kuliah",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "10.00",
+      "sesi_selesai": "12.30",
+      "ruangan": "SKPB (Tower 1)",
+      "kapasitas_bangku": null,
+      "matakuliah": "Kalkulus 2",
+      "sks": 3,
+      "semester": null,
+      "dosen": [],
+      "tipe": "mengulang",
+      "catatan": ""
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "13.00",
+      "sesi_selesai": "15.30",
+      "ruangan": "SKPB (Tower 1)",
+      "kapasitas_bangku": null,
+      "matakuliah": "Kalkulus 2",
+      "sks": 3,
+      "semester": null,
+      "dosen": [],
+      "tipe": "mengulang",
+      "catatan": "13.30-15.10"
+    },
+    {
+      "hari": "SELASA",
+      "sesi_mulai": "15.30",
+      "sesi_selesai": "17.10",
+      "ruangan": "SKPB (Tower 1)",
+      "kapasitas_bangku": null,
+      "matakuliah": "Fisika Dasar",
+      "sks": 3,
+      "semester": null,
+      "dosen": [],
+      "tipe": "mengulang",
+      "catatan": ""
+    }
+  ]
+}

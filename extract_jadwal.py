@@ -66,7 +66,7 @@ Output HANYA JSON valid. Tanpa markdown, tanpa penjelasan, tanpa komentar.
 # ── Client ────────────────────────────────────────────────────────────────────
 
 def get_client() -> genai.Client:
-    return genai.Client(api_key="AQ.Ab8RN6J38ilZD24xR8oZNneWX2jpHYyaMpkYzYdRxdo3_AbA4g")
+    return genai.Client(api_key="ppp ")
 
 
 def load_image_bytes(img_path: Path) -> tuple[bytes, str]:
